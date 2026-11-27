@@ -837,7 +837,7 @@
 1 FAMS @F18@
 1 FAMC @F19@
 1 FAMS @F20@
-1 FAMS @F26@
+1 FAMS @F27@
 1 SOUR @S27@
 2 QUAY 3
 2 NOTE Отец: Алексей Евдокимович Косарев
@@ -1136,9 +1136,9 @@
 2 NOTE Отец: Иван Гаврилович Согалаев
 1 NOTE Однодворец села Левенского (Левинского) Одоевского уезда Тульской губернии. [levenskoe-1782, sogalaev-1795, le
 2 CONC vinskoe-1811, aleksey-levinskoe]
-1 NOTE В 1795 году — 34 года, с женой Анисьей (записанной «Анна […]», 41 года) и детьми Алексеем, Ариной, Федорой и
-2 CONC , рожденными после 1782 года, Лаврентием, Маврой, Татьяной, Маврой второй и Федосьей. [sogalaev-1795, aleksey-
-2 CONC levinskoe]
+1 NOTE В 1795 году — 34 года, с женой Анисьей (записанной «Анна […]», 41 года) и детьми Алексеем, Ариной (в 1782 год
+2 CONC у — Фекла), Федорой и, рожденными после 1782 года, Лаврентием, Маврой, Татьяной, Маврой второй и Федосьей. [so
+2 CONC galaev-1795, aleksey-levinskoe]
 1 NOTE В 1782 году — 21 год, с женой Анисьей Васильевной, сыном Алексеем, году, и дочерьми Феклой и Федорой. [levensk
 2 CONC oe-1782, aleksey-levinskoe]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/evdokim-kosarev.md
@@ -1180,6 +1180,7 @@
 2 SOUR @S64@
 3 QUAY 3
 1 FAMS @F22@
+1 FAMS @F24@
 1 NOTE Однодворец села Левенского (Левинского) Одоевского уезда Тульской губернии. [levenskoe-1782, sogalaev-1795, le
 2 CONC vinskoe-1811, aleksey-levinskoe]
 1 NOTE В 1795 году — 67 лет, с женой Домной и сыном Евдокимом с семьёй. [sogalaev-1795, aleksey-levinskoe]
@@ -1241,6 +1242,259 @@
 2 NOTE Отец: Алексей Евдокимович Косарев
 1 NOTE https://github.com/kosarev/kosarev/blob/main/iulita-alekseevna.md
 0 @I39@ INDI
+1 NAME Домна Дорофеевна /Согалаева/
+2 GIVN Домна Дорофеевна
+2 SURN Согалаева
+2 SOUR @S55@
+3 QUAY 3
+1 NAME Домна Захарьевна /Согалаева/
+2 TYPE aka
+2 SOUR @S52@
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE BET 1723 AND 1724
+2 SOUR @S55@
+3 QUAY 3
+1 RESI
+2 DATE 1782
+2 PLAC с. Левенское
+2 SOUR @S55@
+3 QUAY 3
+1 RESI
+2 DATE 1795
+2 PLAC с. Левенское
+2 SOUR @S52@
+3 QUAY 3
+1 FAMS @F24@
+1 NOTE В 1782 году — «У него ж Ивана вторая жена Домна Дорофеева того ж села однодворческая дочь», 58 лет. [levenskoe
+2 CONC -1782]
+1 NOTE В 1795 году — «У него жена Домна Захарьева(?)», 7… лет: отчество читается неуверенно и расходится со сказкой 1
+2 CONC 782 года. [sogalaev-1795]
+1 NOTE https://github.com/kosarev/kosarev/blob/main/domna-sogalaeva.md
+0 @I40@ INDI
+1 NAME Авдотья Ивановна /Согалаева/
+2 GIVN Авдотья Ивановна
+2 SURN Согалаева
+2 SOUR @S55@
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE BET 1747 AND 1749
+2 SOUR @S55@
+3 QUAY 3
+1 RESI
+2 DATE 1782
+2 PLAC с. Левенское
+2 SOUR @S55@
+3 QUAY 3
+1 RESI
+2 DATE 1795
+2 PLAC с. Левенское
+2 SOUR @S52@
+3 QUAY 3
+1 FAMC @F22@
+1 SOUR @S55@
+2 QUAY 3
+2 NOTE Отец: Иван Гаврилович Согалаев
+1 NOTE В 1782 году — «дочери девки Авдотья», 15 лет по ревизии 1763 года и 33 в 1782 году. [levenskoe-1782]
+1 NOTE В 1795 году — «Дочь Авдотья», 33(?) и 4… лет, по-прежнему в семье отца. [sogalaev-1795]
+1 NOTE https://github.com/kosarev/kosarev/blob/main/avdotya-ivanovna.md
+0 @I41@ INDI
+1 NAME Катерина Ивановна /Согалаева/
+2 GIVN Катерина Ивановна
+2 SURN Согалаева
+2 SOUR @S55@
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE BET 1756 AND 1757
+2 SOUR @S55@
+3 QUAY 3
+1 FAMC @F22@
+1 SOUR @S55@
+2 QUAY 3
+2 NOTE Отец: Иван Гаврилович Согалаев
+1 NOTE 6 лет по ревизии 1763 года; к 1782 году «выдана в замужство того ж села за однодворца». [levenskoe-1782]
+1 NOTE https://github.com/kosarev/kosarev/blob/main/katerina-ivanovna.md
+0 @I42@ INDI
+1 NAME Фекла Евдокимовна /Согалаева/
+2 GIVN Фекла Евдокимовна
+2 SURN Согалаева
+2 SOUR @S55@
+3 QUAY 3
+1 NAME Арина Евдокимовна /Согалаева/
+2 TYPE aka
+2 SOUR @S52@
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE BET 1775 AND 1776
+2 SOUR @S55@
+3 QUAY 3
+1 RESI
+2 DATE 1782
+2 PLAC с. Левенское
+2 SOUR @S55@
+3 QUAY 3
+1 RESI
+2 DATE 1795
+2 PLAC с. Левенское
+2 SOUR @S52@
+3 QUAY 3
+1 FAMC @F23@
+1 SOUR @S55@
+2 QUAY 3
+2 NOTE Отец: Евдоким Иванович Согалаев
+1 SOUR @S55@
+2 QUAY 3
+2 NOTE Мать: Анисья Васильевна Согалаева
+1 NOTE В 1782 году — «дочери Фекла», 6 лет. [levenskoe-1782]
+1 NOTE В 1795 году — «Дочь Арина», 6 лет по ревизии 1782 года и 1… в 1795-м: на месте Феклы 1782 года, тех же лет, та
+2 CONC к что одно из имён записано неверно. [sogalaev-1795]
+1 NOTE https://github.com/kosarev/kosarev/blob/main/fekla-evdokimovna.md
+0 @I43@ INDI
+1 NAME Федора Евдокимовна /Согалаева/
+2 GIVN Федора Евдокимовна
+2 SURN Согалаева
+2 SOUR @S55@
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE BET 1777 AND 1778
+2 SOUR @S55@
+3 QUAY 3
+1 RESI
+2 DATE 1782
+2 PLAC с. Левенское
+2 SOUR @S55@
+3 QUAY 3
+1 RESI
+2 DATE 1795
+2 PLAC с. Левенское
+2 SOUR @S52@
+3 QUAY 3
+1 FAMC @F23@
+1 SOUR @S55@
+2 QUAY 3
+2 NOTE Отец: Евдоким Иванович Согалаев
+1 SOUR @S55@
+2 QUAY 3
+2 NOTE Мать: Анисья Васильевна Согалаева
+1 NOTE В 1782 году — «Федора», 4 года. [levenskoe-1782]
+1 NOTE В 1795 году — «Федора», 4 года по ревизии 1782 года и 17 в 1795-м. [sogalaev-1795]
+1 NOTE Слабое совпадение: «Гаврилы Ефимова вторая жена Федора Евдокимова», 35 лет, в Левинском в 1816 году (семья № 1
+2 CONC 18). [? daughters-1816]
+1 NOTE https://github.com/kosarev/kosarev/blob/main/fedora-evdokimovna.md
+0 @I44@ INDI
+1 NAME Мавра Евдокимовна /Согалаева/
+2 GIVN Мавра Евдокимовна
+2 SURN Согалаева
+2 SOUR @S52@
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE BET 1786 AND 1787
+2 SOUR @S52@
+3 QUAY 3
+1 RESI
+2 DATE 1795
+2 PLAC с. Левенское
+2 SOUR @S52@
+3 QUAY 3
+1 FAMC @F23@
+1 SOUR @S52@
+2 QUAY 3
+2 NOTE Отец: Евдоким Иванович Согалаев
+1 SOUR @S52@
+2 QUAY 3
+2 NOTE Мать: Анисья Васильевна Согалаева
+1 NOTE В 1795 году — «Мавра», 8 лет, родившаяся после ревизии 1782 года. [sogalaev-1795]
+1 NOTE Она или младшая сестра, Мавра вторая, 17 июля 1808 года, 20 лет, венчалась в Левенском с однодворцем Алексее
+2 CONC м Максимовым, 25 лет. [? mavra-1808]
+1 NOTE https://github.com/kosarev/kosarev/blob/main/mavra-evdokimovna.md
+0 @I45@ INDI
+1 NAME Мавра Евдокимовна /Согалаева/
+2 GIVN Мавра Евдокимовна
+2 SURN Согалаева
+2 SOUR @S52@
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE BET 1788 AND 1789
+2 SOUR @S52@
+3 QUAY 3
+1 RESI
+2 DATE 1795
+2 PLAC с. Левенское
+2 SOUR @S52@
+3 QUAY 3
+1 FAMC @F23@
+1 SOUR @S52@
+2 QUAY 3
+2 NOTE Отец: Евдоким Иванович Согалаев
+1 SOUR @S52@
+2 QUAY 3
+2 NOTE Мать: Анисья Васильевна Согалаева
+1 NOTE В 1795 году — «Мавра вторая», 6 лет. [sogalaev-1795]
+1 NOTE Она или старшая сестра, Мавра, 17 июля 1808 года, 20 лет, венчалась в Левенском с однодворцем Алексеем Максимо
+2 CONC вым, 25 лет. [? mavra-1808]
+1 NOTE https://github.com/kosarev/kosarev/blob/main/mavra-evdokimovna-2.md
+0 @I46@ INDI
+1 NAME Татьяна Евдокимовна /Согалаева/
+2 GIVN Татьяна Евдокимовна
+2 SURN Согалаева
+2 SOUR @S52@
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE BET 1787 AND 1788
+2 SOUR @S52@
+3 QUAY 3
+1 RESI
+2 DATE 1795
+2 PLAC с. Левенское
+2 SOUR @S52@
+3 QUAY 3
+1 FAMC @F23@
+1 SOUR @S52@
+2 QUAY 3
+2 NOTE Отец: Евдоким Иванович Согалаев
+1 SOUR @S52@
+2 QUAY 3
+2 NOTE Мать: Анисья Васильевна Согалаева
+1 NOTE В 1795 году — «Татьяна», 7 лет. [sogalaev-1795]
+1 NOTE В июле 1806 года, по-видимому, восприемница дочери брата Алексея, Иулиты: «однодворческая Татьяна Евдакимова»
+2 CONC . [levenskoe-metrics-1806-1808, aleksey-levinskoe]
+1 NOTE https://github.com/kosarev/kosarev/blob/main/tatyana-evdokimovna.md
+0 @I47@ INDI
+1 NAME Федосья Евдокимовна /Согалаева/
+2 GIVN Федосья Евдокимовна
+2 SURN Согалаева
+2 SOUR @S52@
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE BET 1792 AND 1793
+2 SOUR @S52@
+3 QUAY 3
+1 RESI
+2 DATE 1795
+2 PLAC с. Левенское
+2 SOUR @S52@
+3 QUAY 3
+1 FAMC @F23@
+1 SOUR @S52@
+2 QUAY 3
+2 NOTE Отец: Евдоким Иванович Согалаев
+1 SOUR @S52@
+2 QUAY 3
+2 NOTE Мать: Анисья Васильевна Согалаева
+1 NOTE В 1795 году — «Федосья», 2 лет. [sogalaev-1795]
+1 NOTE Слабое совпадение: «Данилы Федорова жена Федосья Евдокимова», 20 лет, в Левинском в 1816 году (семья № 70). [
+2 CONC ? daughters-1816]
+1 NOTE https://github.com/kosarev/kosarev/blob/main/fedosya-evdokimovna.md
+0 @I48@ INDI
 1 NAME Евдокия /Косарева/
 2 GIVN Евдокия
 2 SURN Косарева
@@ -1259,7 +1513,7 @@
 1 NOTE Вероятно, первая жена Устина: в 1850 году его старшие дети записаны «от 1 жены», а жена — уже вторая, Авдоть
 2 CONC я Федоровна; Евдокии в семье нет. [? first-wife-1850]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/evdokiya-kosareva.md
-0 @I40@ INDI
+0 @I49@ INDI
 1 NAME Петр Устинович /Косарев/
 2 GIVN Петр Устинович
 2 SURN Косарев
@@ -1275,10 +1529,10 @@
 3 QUAY 3
 2 SOUR @S28@
 3 QUAY 3
-2 SOUR @S156@
+2 SOUR @S158@
 3 QUAY 1
 1 FAMC @F20@
-1 FAMS @F24@
+1 FAMS @F25@
 1 SOUR @S27@
 2 QUAY 3
 2 NOTE Отец: Устин Алексеевич Косарев
@@ -1290,7 +1544,7 @@
 2 NOTE Мать: Евдокия Косарева
 1 NOTE В 1850 году ему 20 лет, женат; живёт в семье деда Алексея, № 141. [revision-1850]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/petr-ustinovich.md
-0 @I41@ INDI
+0 @I50@ INDI
 1 NAME Иван Устинович /Косарев/
 2 GIVN Иван Устинович
 2 SURN Косарев
@@ -1302,7 +1556,7 @@
 2 PLAC с. Малая Быковка
 2 SOUR @S28@
 3 QUAY 3
-2 SOUR @S157@
+2 SOUR @S159@
 3 QUAY 1
 1 FAMC @F20@
 1 SOUR @S28@
@@ -1312,7 +1566,7 @@
 2 QUAY 1
 2 NOTE Мать: Евдокия Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/ivan-ustinovich.md
-0 @I42@ INDI
+0 @I51@ INDI
 1 NAME Акулина Устиновна /Косарева/
 2 GIVN Акулина Устиновна
 2 SURN Косарева
@@ -1331,7 +1585,7 @@
 1 NOTE Слабое совпадение: возможно, это она — «Лазаря Константинова жена Акулина Устинова», 25 лет, в ревизской сказк
 2 CONC е 1858 года; тогда в 1850 году ей было 18 лет, а не 13. [? akulina-1858]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/akulina-ustinovna.md
-0 @I43@ INDI
+0 @I52@ INDI
 1 NAME Авдотья Устиновна /Косарева/
 2 GIVN Авдотья Устиновна
 2 SURN Косарева
@@ -1343,7 +1597,7 @@
 2 PLAC с. Малая Быковка
 2 SOUR @S28@
 3 QUAY 3
-2 SOUR @S159@
+2 SOUR @S161@
 3 QUAY 1
 1 FAMC @F20@
 1 SOUR @S28@
@@ -1353,7 +1607,7 @@
 2 QUAY 1
 2 NOTE Мать: Евдокия Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/avdotya-ustinovna.md
-0 @I44@ INDI
+0 @I53@ INDI
 1 NAME Устинья Алексеевна /Косарева/
 2 GIVN Устинья Алексеевна
 2 SURN Косарева
@@ -1362,7 +1616,7 @@
 1 NAME Устинья Алексеевна /Гундорова/
 2 GIVN Устинья Алексеевна
 2 SURN Гундорова
-2 SOUR @S160@
+2 SOUR @S162@
 3 QUAY 1
 2 SOUR @S27@
 3 QUAY 3
@@ -1372,10 +1626,10 @@
 2 PLAC с. Малая Быковка
 2 SOUR @S27@
 3 QUAY 3
-2 SOUR @S162@
+2 SOUR @S164@
 3 QUAY 1
 1 FAMC @F19@
-1 FAMS @F25@
+1 FAMS @F26@
 1 SOUR @S27@
 2 QUAY 3
 2 NOTE Отец: Алексей Евдокимович Косарев
@@ -1383,7 +1637,7 @@
 2 CONC , в семье Гундоровых (№ 130); в 1858 году — 40 лет, в соседнем с братом Устином дворе (№ 127). [? ustinya-gund
 2 CONC orova]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/ustinya-alekseevna.md
-0 @I45@ INDI
+0 @I54@ INDI
 1 NAME Никифор Акимович /Гундоров/
 2 GIVN Никифор Акимович
 2 SURN Гундоров
@@ -1394,11 +1648,11 @@
 2 DATE BET 1816 AND 1817
 2 SOUR @S47@
 3 QUAY 3
-1 FAMS @F25@
+1 FAMS @F26@
 1 NOTE В ревизских сказках 1850 и 1858 годов — в семье отца, Акима Матвеева Гундорова (№ 130, затем № 127), с женой У
 2 CONC стиньей Алексеевой и сыновьями. [revision-1850-list]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/nikifor-gundorov.md
-0 @I46@ INDI
+0 @I55@ INDI
 1 NAME Дорофей Никифорович /Гундоров/
 2 GIVN Дорофей Никифорович
 2 SURN Гундоров
@@ -1410,17 +1664,17 @@
 2 PLAC с. Малая Быковка
 2 SOUR @S47@
 3 QUAY 3
-2 SOUR @S163@
+2 SOUR @S165@
 3 QUAY 1
-1 FAMC @F25@
+1 FAMC @F26@
 1 SOUR @S47@
 2 QUAY 3
 2 NOTE Отец: Никифор Акимович Гундоров
-1 SOUR @S160@
+1 SOUR @S162@
 2 QUAY 1
 2 NOTE Мать: Устинья Алексеевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/dorofey-nikiforovich.md
-0 @I47@ INDI
+0 @I56@ INDI
 1 NAME Степан Никифорович /Гундоров/
 2 GIVN Степан Никифорович
 2 SURN Гундоров
@@ -1432,39 +1686,39 @@
 2 PLAC с. Малая Быковка
 2 SOUR @S47@
 3 QUAY 3
-2 SOUR @S164@
+2 SOUR @S166@
 3 QUAY 1
-1 FAMC @F25@
+1 FAMC @F26@
 1 SOUR @S47@
 2 QUAY 3
 2 NOTE Отец: Никифор Акимович Гундоров
-1 SOUR @S160@
+1 SOUR @S162@
 2 QUAY 1
 2 NOTE Мать: Устинья Алексеевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/stepan-nikiforovich.md
-0 @I48@ INDI
+0 @I57@ INDI
 1 NAME Сидор Никифорович /Гундоров/
 2 GIVN Сидор Никифорович
 2 SURN Гундоров
-2 SOUR @S161@
+2 SOUR @S163@
 3 QUAY 3
 1 SEX M
 1 BIRT
 2 DATE BET 1857 AND 1858
 2 PLAC с. Малая Быковка
-2 SOUR @S161@
+2 SOUR @S163@
 3 QUAY 3
-2 SOUR @S165@
+2 SOUR @S167@
 3 QUAY 1
-1 FAMC @F25@
-1 SOUR @S161@
+1 FAMC @F26@
+1 SOUR @S163@
 2 QUAY 3
 2 NOTE Отец: Никифор Акимович Гундоров
-1 SOUR @S160@
+1 SOUR @S162@
 2 QUAY 1
 2 NOTE Мать: Устинья Алексеевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/sidor-nikiforovich.md
-0 @I49@ INDI
+0 @I58@ INDI
 1 NAME Афимья Устиновна /Косарева/
 2 GIVN Афимья Устиновна
 2 SURN Косарева
@@ -1476,7 +1730,7 @@
 2 PLAC с. Малая Быковка
 2 SOUR @S31@
 3 QUAY 3
-2 SOUR @S166@
+2 SOUR @S168@
 3 QUAY 1
 1 FAMC @F18@
 1 SOUR @S31@
@@ -1487,7 +1741,7 @@
 2 NOTE Мать: Авдотья Федоровна Косарева
 1 NOTE Имя читается неуверенно: «Афимья(?)». [revision-1858]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/afimya-ustinovna.md
-0 @I50@ INDI
+0 @I59@ INDI
 1 NAME Дарья Петровна /Косарева/
 2 GIVN Дарья Петровна
 2 SURN Косарева
@@ -1498,7 +1752,7 @@
 2 DATE BET 1857 AND 1858
 2 SOUR @S31@
 3 QUAY 3
-1 FAMC @F24@
+1 FAMC @F25@
 1 SOUR @S31@
 2 QUAY 3
 2 NOTE Отец: Петр Устинович Косарев
@@ -1507,7 +1761,7 @@
 2 NOTE Мать: Марья Кузьминична Косарева
 1 NOTE В апреле 1858 года — полугода. [revision-1858]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/darya-petrovna.md
-0 @I51@ INDI
+0 @I60@ INDI
 1 NAME Александра Устиновна /Косарева/
 2 GIVN Александра Устиновна
 2 SURN Косарева
@@ -1519,7 +1773,7 @@
 2 PLAC с. Малая Быковка
 2 SOUR @S28@
 3 QUAY 3
-2 SOUR @S167@
+2 SOUR @S169@
 3 QUAY 1
 1 DEAT
 2 DATE BET 1850 AND 1858
@@ -1535,7 +1789,7 @@
 1 NOTE В ревизской сказке 1858 года её уже нет; вероятно, умерла в младенчестве. [? absent-1858]
 1 NOTE В сентябре 1850 года ей 4 месяца. [revision-1850]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/aleksandra-ustinovna.md
-0 @I52@ INDI
+0 @I61@ INDI
 1 NAME Авдотья Федоровна /Косарева/
 2 GIVN Авдотья Федоровна
 2 SURN Косарева
@@ -1548,7 +1802,7 @@
 3 QUAY 3
 1 FAMS @F18@
 1 NOTE https://github.com/kosarev/kosarev/blob/main/avdotya-fedorovna.md
-0 @I53@ INDI
+0 @I62@ INDI
 1 NAME Марья Кузьминична /Косарева/
 2 GIVN Марья Кузьминична
 2 SURN Косарева
@@ -1559,9 +1813,9 @@
 2 DATE BET 1829 AND 1830
 2 SOUR @S28@
 3 QUAY 3
-1 FAMS @F24@
+1 FAMS @F25@
 1 NOTE https://github.com/kosarev/kosarev/blob/main/marya-kuzminichna.md
-0 @I54@ INDI
+0 @I63@ INDI
 1 NAME Василий Устинович /Косарев/
 2 GIVN Василий Устинович
 2 SURN Косарев
@@ -1576,8 +1830,8 @@
 2 DATE BET 1850 AND 1851
 2 SOUR @S134@
 3 QUAY 1
-1 FAMC @F26@
-1 FAMS @F27@
+1 FAMC @F27@
+1 FAMS @F28@
 1 SOUR @S134@
 2 QUAY 1
 2 NOTE Отец: Устин Алексеевич Косарев
@@ -1588,7 +1842,7 @@
 2 CONC илий, 7 лет, родившийся между сентябрём 1850 и апрелем 1851 года, — вероятно, это он, хотя по исповедной ведом
 2 CONC ости 1910 года он на 4 года моложе. [? ustin-sons]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/vasiliy-ustinovich.md
-0 @I55@ INDI
+0 @I64@ INDI
 1 NAME Константин Устинович /Косарев/
 2 GIVN Константин Устинович
 2 SURN Косарев
@@ -1599,8 +1853,8 @@
 2 DATE BET 1859 AND 1860
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F26@
-1 FAMS @F28@
+1 FAMC @F27@
+1 FAMS @F29@
 1 SOUR @S134@
 2 QUAY 1
 2 NOTE Отец: Устин Алексеевич Косарев
@@ -1610,7 +1864,7 @@
 2 CONC еди которых был Устин; по возрасту — брат Акима Устиновича. В ревизской сказке 1858 года (апрель) его в семь
 2 CONC е Устина ещё нет — по возрасту он родился позже. [? ustin-sons]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/konstantin-ustinovich.md
-0 @I56@ INDI
+0 @I65@ INDI
 1 NAME Анастасия Трофимовна /Косарева/
 2 GIVN Анастасия Трофимовна
 2 SURN Косарева
@@ -1621,14 +1875,14 @@
 2 DATE BET 1855 AND 1856
 2 SOUR @S76@
 3 QUAY 3
-1 FAMS @F27@
+1 FAMS @F28@
 1 NOTE Слабое совпадение: возможно, дочь Трофима Алексеевича Желудкова, одного из однодворцев — совладельцев земли ок
 2 CONC оло 1833 года. [? anastasiya-zheludkova]
 1 NOTE Трофим Алексеев Желудков в 1835 году — однодворец Малой Быковки, 37 лет (около 1798 года рождения), брат Родио
 2 CONC на Алексеева Желудкова; если Анастасия — его дочь, она родилась, когда ему было около 57 лет. [? trofim-zhelud
 2 CONC kov-1835]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/anastasiya-trofimovna.md
-0 @I57@ INDI
+0 @I66@ INDI
 1 NAME Семен Васильевич /Косарев/
 2 GIVN Семен Васильевич
 2 SURN Косарев
@@ -1639,17 +1893,17 @@
 2 DATE BET 1874 AND 1875
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F27@
-1 FAMS @F29@
+1 FAMC @F28@
+1 FAMS @F30@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Василий Устинович Косарев
-1 SOUR @S170@
+1 SOUR @S172@
 2 QUAY 1
 2 NOTE Мать: Анастасия Трофимовна Косарева
 1 NOTE В 1901 году — свидетель на венчании брата Алексея. [kuznetsov-registers]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/semen-vasilevich.md
-0 @I58@ INDI
+0 @I67@ INDI
 1 NAME Анна Григорьевна /Косарева/
 2 GIVN Анна Григорьевна
 2 SURN Косарева
@@ -1660,9 +1914,9 @@
 2 DATE BET 1877 AND 1878
 2 SOUR @S76@
 3 QUAY 3
-1 FAMS @F29@
+1 FAMS @F30@
 1 NOTE https://github.com/kosarev/kosarev/blob/main/anna-grigorevna.md
-0 @I59@ INDI
+0 @I68@ INDI
 1 NAME Михаил Семенович /Косарев/
 2 GIVN Михаил Семенович
 2 SURN Косарев
@@ -1673,15 +1927,15 @@
 2 DATE BET 1894 AND 1895
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F29@
+1 FAMC @F30@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Семен Васильевич Косарев
-1 SOUR @S171@
+1 SOUR @S173@
 2 QUAY 1
 2 NOTE Мать: Анна Григорьевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/mikhail-semenovich.md
-0 @I60@ INDI
+0 @I69@ INDI
 1 NAME Иван Семенович /Косарев/
 2 GIVN Иван Семенович
 2 SURN Косарев
@@ -1692,15 +1946,15 @@
 2 DATE BET 1899 AND 1900
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F29@
+1 FAMC @F30@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Семен Васильевич Косарев
-1 SOUR @S171@
+1 SOUR @S173@
 2 QUAY 1
 2 NOTE Мать: Анна Григорьевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/ivan-semenovich.md
-0 @I61@ INDI
+0 @I70@ INDI
 1 NAME Константин Семенович /Косарев/
 2 GIVN Константин Семенович
 2 SURN Косарев
@@ -1711,15 +1965,15 @@
 2 DATE BET 1900 AND 1901
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F29@
+1 FAMC @F30@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Семен Васильевич Косарев
-1 SOUR @S171@
+1 SOUR @S173@
 2 QUAY 1
 2 NOTE Мать: Анна Григорьевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/konstantin-semenovich.md
-0 @I62@ INDI
+0 @I71@ INDI
 1 NAME Мария Семеновна /Косарева/
 2 GIVN Мария Семеновна
 2 SURN Косарева
@@ -1730,15 +1984,15 @@
 2 DATE BET 1905 AND 1906
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F29@
+1 FAMC @F30@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Семен Васильевич Косарев
-1 SOUR @S171@
+1 SOUR @S173@
 2 QUAY 1
 2 NOTE Мать: Анна Григорьевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/mariya-semenovna.md
-0 @I63@ INDI
+0 @I72@ INDI
 1 NAME Алексей Семенович /Косарев/
 2 GIVN Алексей Семенович
 2 SURN Косарев
@@ -1749,15 +2003,15 @@
 2 DATE 1907
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F29@
+1 FAMC @F30@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Семен Васильевич Косарев
-1 SOUR @S171@
+1 SOUR @S173@
 2 QUAY 1
 2 NOTE Мать: Анна Григорьевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/aleksey-semenovich.md
-0 @I64@ INDI
+0 @I73@ INDI
 1 NAME Алексей Васильевич /Косарев/
 2 GIVN Алексей Васильевич
 2 SURN Косарев
@@ -1770,12 +2024,12 @@
 3 QUAY 3
 2 SOUR @S25@
 3 QUAY 3
-1 FAMC @F27@
-1 FAMS @F30@
+1 FAMC @F28@
+1 FAMS @F31@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Василий Устинович Косарев
-1 SOUR @S170@
+1 SOUR @S172@
 2 QUAY 1
 2 NOTE Мать: Анастасия Трофимовна Косарева
 1 NOTE 15 января 1901 года, 20 лет, венчался с Анной Алексеевной Кондрашевой, 17 лет, оба — из Бобова хутора (метриче
@@ -1788,7 +2042,7 @@
 1 NOTE Слабое совпадение: вероятно, это он — «Алексей Косарев», свидетель на венчании в Бобове 9 января 1915 года. [
 2 CONC ? aleksey-witness-1915]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/aleksey-vasilevich.md
-0 @I65@ INDI
+0 @I74@ INDI
 1 NAME Анна Алексеевна /Косарева/
 2 GIVN Анна Алексеевна
 2 SURN Косарева
@@ -1811,11 +2065,11 @@
 2 DATE BET 1883 AND 1884
 2 SOUR @S25@
 3 QUAY 3
-1 FAMS @F30@
+1 FAMS @F31@
 1 NOTE Возраст в двух документах расходится примерно на 4 года; запись о венчании 1901 года, вероятно, точнее. [? ann
 2 CONC a-age]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/anna-kondrasheva.md
-0 @I66@ INDI
+0 @I75@ INDI
 1 NAME Елена Алексеевна /Косарева/
 2 GIVN Елена Алексеевна
 2 SURN Косарева
@@ -1826,15 +2080,15 @@
 2 DATE BET 1905 AND 1906
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F30@
+1 FAMC @F31@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Алексей Васильевич Косарев
-1 SOUR @S171@
+1 SOUR @S173@
 2 QUAY 1
 2 NOTE Мать: Анна Алексеевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/elena-alekseevna.md
-0 @I67@ INDI
+0 @I76@ INDI
 1 NAME Александра Алексеевна /Косарева/
 2 GIVN Александра Алексеевна
 2 SURN Косарева
@@ -1845,15 +2099,15 @@
 2 DATE BET 1907 AND 1908
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F30@
+1 FAMC @F31@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Алексей Васильевич Косарев
-1 SOUR @S171@
+1 SOUR @S173@
 2 QUAY 1
 2 NOTE Мать: Анна Алексеевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/aleksandra-alekseevna.md
-0 @I68@ INDI
+0 @I77@ INDI
 1 NAME Михаил Васильевич /Косарев/
 2 GIVN Михаил Васильевич
 2 SURN Косарев
@@ -1864,19 +2118,19 @@
 2 DATE 1887
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F27@
-1 FAMS @F31@
+1 FAMC @F28@
+1 FAMS @F32@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Василий Устинович Косарев
-1 SOUR @S170@
+1 SOUR @S172@
 2 QUAY 1
 2 NOTE Мать: Анастасия Трофимовна Косарева
 1 NOTE В 1910 году ему и брату Ивану — по 22 года 8 месяцев: вероятно, близнецы. [confession-1910]
 1 NOTE 28 октября 1918 года — свидетель по жениху на венчании Никифора Филипповича Жиганова из Бобова, вместе с Серге
 2 CONC ем Филипповичем Жигановым. [kuznetsov-registers]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/mikhail-vasilevich.md
-0 @I69@ INDI
+0 @I78@ INDI
 1 NAME Наталья Филипповна /Косарева/
 2 GIVN Наталья Филипповна
 2 SURN Косарева
@@ -1887,11 +2141,11 @@
 2 DATE BET 1887 AND 1888
 2 SOUR @S76@
 3 QUAY 3
-1 FAMS @F31@
+1 FAMS @F32@
 1 NOTE Слабое совпадение: возможно, урождённая Жиганова, сестра Никифора и Сергея Филипповичей Жигановых: её муж Миха
 2 CONC ил был свидетелем вместе с Сергеем на венчании Никифора в 1918 году. [? natalya-zhiganova]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/natalya-filippovna.md
-0 @I70@ INDI
+0 @I79@ INDI
 1 NAME Иван Васильевич /Косарев/
 2 GIVN Иван Васильевич
 2 SURN Косарев
@@ -1902,17 +2156,17 @@
 2 DATE 1887
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F27@
-1 FAMS @F32@
+1 FAMC @F28@
+1 FAMS @F33@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Василий Устинович Косарев
-1 SOUR @S170@
+1 SOUR @S172@
 2 QUAY 1
 2 NOTE Мать: Анастасия Трофимовна Косарева
 1 NOTE В 1910 году ему и брату Михаилу — по 22 года 8 месяцев: вероятно, близнецы. [confession-1910]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/ivan-vasilevich.md
-0 @I71@ INDI
+0 @I80@ INDI
 1 NAME Екатерина Петровна /Косарева/
 2 GIVN Екатерина Петровна
 2 SURN Косарева
@@ -1923,9 +2177,9 @@
 2 DATE BET 1887 AND 1888
 2 SOUR @S76@
 3 QUAY 3
-1 FAMS @F32@
+1 FAMS @F33@
 1 NOTE https://github.com/kosarev/kosarev/blob/main/ekaterina-petrovna.md
-0 @I72@ INDI
+0 @I81@ INDI
 1 NAME Матрена Васильевна /Косарева/
 2 GIVN Матрена Васильевна
 2 SURN Косарева
@@ -1936,15 +2190,15 @@
 2 DATE BET 1892 AND 1893
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F27@
+1 FAMC @F28@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Василий Устинович Косарев
-1 SOUR @S170@
+1 SOUR @S172@
 2 QUAY 1
 2 NOTE Мать: Анастасия Трофимовна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/matrena-vasilevna.md
-0 @I73@ INDI
+0 @I82@ INDI
 1 NAME Георгий Васильевич /Косарев/
 2 GIVN Георгий Васильевич
 2 SURN Косарев
@@ -1952,9 +2206,9 @@
 3 QUAY 3
 1 NAME Егор Васильевич /Косарев/
 2 TYPE aka
-2 SOUR @S175@
+2 SOUR @S177@
 3 QUAY 3
-2 SOUR @S176@
+2 SOUR @S178@
 3 QUAY 1
 1 SEX M
 1 BIRT
@@ -1962,23 +2216,23 @@
 2 PLAC с. Бобово
 2 SOUR @S76@
 3 QUAY 3
-2 SOUR @S175@
+2 SOUR @S177@
 3 QUAY 3
-2 SOUR @S176@
+2 SOUR @S178@
 3 QUAY 1
 1 BIRT
 2 DATE 23 APR 1892
-2 SOUR @S175@
+2 SOUR @S177@
 3 QUAY 3
-2 SOUR @S176@
+2 SOUR @S178@
 3 QUAY 1
-1 FAMC @F27@
-1 FAMS @F33@
+1 FAMC @F28@
 1 FAMS @F34@
+1 FAMS @F35@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Василий Устинович Косарев
-1 SOUR @S170@
+1 SOUR @S172@
 2 QUAY 1
 2 NOTE Мать: Анастасия Трофимовна Косарева
 1 NOTE Вероятно, это Егор Васильевич Косарев, родившийся 23 апреля 1892 года в Бобове: Егор — народная форма имени Ге
@@ -1991,61 +2245,61 @@
 1 NOTE 5 января 1945 года направлен в лазарет для военнопленных с заболеванием лёгких; домой не вернулся, числился пр
 2 CONC опавшим без вести; скорее всего, умер в этом лазарете. [obd-egor, ? egor-identity]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/georgiy-vasilevich.md
-0 @I74@ INDI
+0 @I83@ INDI
 1 NAME Варвара /Косарева/
 2 GIVN Варвара
 2 SURN Косарева
-2 SOUR @S175@
+2 SOUR @S177@
 3 QUAY 3
-2 SOUR @S176@
+2 SOUR @S178@
 3 QUAY 1
 1 SEX F
-1 FAMS @F33@
+1 FAMS @F34@
 1 NOTE В годы войны жила на станции Ершов Рязано-Уральской железной дороги, Саратовская область. [obd-egor, ? egor-id
 2 CONC entity]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/varvara-kosareva.md
-0 @I75@ INDI
+0 @I84@ INDI
 1 NAME Василий Егорович /Косарев/
 2 GIVN Василий Егорович
 2 SURN Косарев
-2 SOUR @S175@
+2 SOUR @S177@
 3 QUAY 3
-2 SOUR @S176@
+2 SOUR @S178@
 3 QUAY 1
 1 SEX M
-1 FAMC @F34@
-1 SOUR @S175@
+1 FAMC @F35@
+1 SOUR @S177@
 2 QUAY 3
 2 NOTE Отец: Георгий Васильевич Косарев
-1 SOUR @S176@
+1 SOUR @S178@
 2 QUAY 1
 2 NOTE Отец: Георгий Васильевич Косарев
 1 NOTE Старший сын; участник Великой Отечественной войны; жил в Ершове. [obd-egor, ? egor-identity]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/vasiliy-egorovich.md
-0 @I76@ INDI
+0 @I85@ INDI
 1 NAME Петр Егорович /Косарев/
 2 GIVN Петр Егорович
 2 SURN Косарев
-2 SOUR @S175@
+2 SOUR @S177@
 3 QUAY 3
-2 SOUR @S176@
+2 SOUR @S178@
 3 QUAY 1
 1 SEX M
 1 DEAT
 2 DATE 1996
-2 SOUR @S175@
+2 SOUR @S177@
 3 QUAY 3
-2 SOUR @S176@
+2 SOUR @S178@
 3 QUAY 1
-1 FAMC @F34@
-1 SOUR @S175@
+1 FAMC @F35@
+1 SOUR @S177@
 2 QUAY 3
 2 NOTE Отец: Георгий Васильевич Косарев
-1 SOUR @S176@
+1 SOUR @S178@
 2 QUAY 1
 2 NOTE Отец: Георгий Васильевич Косарев
 1 NOTE https://github.com/kosarev/kosarev/blob/main/petr-egorovich.md
-0 @I77@ INDI
+0 @I86@ INDI
 1 NAME Андрей Васильевич /Косарев/
 2 GIVN Андрей Васильевич
 2 SURN Косарев
@@ -2056,15 +2310,15 @@
 2 DATE BET 1897 AND 1898
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F27@
+1 FAMC @F28@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Василий Устинович Косарев
-1 SOUR @S170@
+1 SOUR @S172@
 2 QUAY 1
 2 NOTE Мать: Анастасия Трофимовна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/andrey-vasilevich.md
-0 @I78@ INDI
+0 @I87@ INDI
 1 NAME Ефросинья Кондратьевна /Косарева/
 2 GIVN Ефросинья Кондратьевна
 2 SURN Косарева
@@ -2075,9 +2329,9 @@
 2 DATE BET 1859 AND 1860
 2 SOUR @S76@
 3 QUAY 3
-1 FAMS @F28@
+1 FAMS @F29@
 1 NOTE https://github.com/kosarev/kosarev/blob/main/efrosinya-kondratevna.md
-0 @I79@ INDI
+0 @I88@ INDI
 1 NAME Михаил Константинович /Косарев/
 2 GIVN Михаил Константинович
 2 SURN Косарев
@@ -2088,16 +2342,16 @@
 2 DATE BET 1890 AND 1891
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F28@
-1 FAMS @F35@
+1 FAMC @F29@
+1 FAMS @F36@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Константин Устинович Косарев
-1 SOUR @S177@
+1 SOUR @S179@
 2 QUAY 1
 2 NOTE Мать: Ефросинья Кондратьевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/mikhail-konstantinovich.md
-0 @I80@ INDI
+0 @I89@ INDI
 1 NAME Татьяна Константиновна /Косарева/
 2 GIVN Татьяна Константиновна
 2 SURN Косарева
@@ -2108,15 +2362,15 @@
 2 DATE BET 1892 AND 1893
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F28@
+1 FAMC @F29@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Константин Устинович Косарев
-1 SOUR @S177@
+1 SOUR @S179@
 2 QUAY 1
 2 NOTE Мать: Ефросинья Кондратьевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/tatyana-konstantinovna.md
-0 @I81@ INDI
+0 @I90@ INDI
 1 NAME Матрона Константиновна /Косарева/
 2 GIVN Матрона Константиновна
 2 SURN Косарева
@@ -2127,15 +2381,15 @@
 2 DATE BET 1900 AND 1901
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F28@
+1 FAMC @F29@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Константин Устинович Косарев
-1 SOUR @S177@
+1 SOUR @S179@
 2 QUAY 1
 2 NOTE Мать: Ефросинья Кондратьевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/matrona-konstantinovna.md
-0 @I82@ INDI
+0 @I91@ INDI
 1 NAME Наталья Романовна /Косарева/
 2 GIVN Наталья Романовна
 2 SURN Косарева
@@ -2146,9 +2400,9 @@
 2 DATE BET 1889 AND 1890
 2 SOUR @S76@
 3 QUAY 3
-1 FAMS @F35@
+1 FAMS @F36@
 1 NOTE https://github.com/kosarev/kosarev/blob/main/natalya-romanovna.md
-0 @I83@ INDI
+0 @I92@ INDI
 1 NAME Григорий Васильевич /Косарев/
 2 GIVN Григорий Васильевич
 2 SURN Косарев
@@ -2159,12 +2413,12 @@
 2 DATE BET 1878 AND 1879
 2 SOUR @S76@
 3 QUAY 3
-1 FAMS @F36@
+1 FAMS @F37@
 1 NOTE В 1910 году жил в Бобове, двор № 4 по исповедной ведомости. [confession-1910]
 1 NOTE Слабое совпадение: возможно, сын Василия Устиновича, отделившийся от отца: то же отчество, то же село, а по во
 2 CONC зрасту — между его сыновьями Семеном и Алексеем. [? grigoriy-son]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/grigoriy-vasilevich.md
-0 @I84@ INDI
+0 @I93@ INDI
 1 NAME Клавдия Васильевна /Косарева/
 2 GIVN Клавдия Васильевна
 2 SURN Косарева
@@ -2175,11 +2429,11 @@
 2 DATE BET 1879 AND 1880
 2 SOUR @S76@
 3 QUAY 3
-1 FAMS @F36@
+1 FAMS @F37@
 1 NOTE Записана в дворе № 4 сразу после Григория Васильевича, без пометки «жена»; вероятно, его жена, но отчество у н
 2 CONC её то же, что у него, так что она может быть и его сестрой. [? children-order-1910]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/klavdiya-vasilevna.md
-0 @I85@ INDI
+0 @I94@ INDI
 1 NAME Феврония Григорьевна /Косарева/
 2 GIVN Феврония Григорьевна
 2 SURN Косарева
@@ -2190,15 +2444,15 @@
 2 DATE BET 1900 AND 1901
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F36@
+1 FAMC @F37@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Григорий Васильевич Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Клавдия Васильевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/fevroniya-grigorevna.md
-0 @I86@ INDI
+0 @I95@ INDI
 1 NAME Петр Григорьевич /Косарев/
 2 GIVN Петр Григорьевич
 2 SURN Косарев
@@ -2209,15 +2463,15 @@
 2 DATE 1906
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F36@
+1 FAMC @F37@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Григорий Васильевич Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Клавдия Васильевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/petr-grigorevich.md
-0 @I87@ INDI
+0 @I96@ INDI
 1 NAME Александр Григорьевич /Косарев/
 2 GIVN Александр Григорьевич
 2 SURN Косарев
@@ -2228,15 +2482,15 @@
 2 DATE 1907
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F36@
+1 FAMC @F37@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Григорий Васильевич Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Клавдия Васильевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/aleksandr-grigorevich.md
-0 @I88@ INDI
+0 @I97@ INDI
 1 NAME Михаил Григорьевич /Косарев/
 2 GIVN Михаил Григорьевич
 2 SURN Косарев
@@ -2247,15 +2501,15 @@
 2 DATE 1908
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F36@
+1 FAMC @F37@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Григорий Васильевич Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Клавдия Васильевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/mikhail-grigorevich.md
-0 @I89@ INDI
+0 @I98@ INDI
 1 NAME Федор Иванович /Косарев/
 2 GIVN Федор Иванович
 2 SURN Косарев
@@ -2266,7 +2520,7 @@
 2 DATE BET 1874 AND 1875
 2 SOUR @S76@
 3 QUAY 3
-1 FAMS @F37@
+1 FAMS @F38@
 1 NOTE В 1910 году жил в Бобове, двор № 11 по исповедной ведомости. [confession-1910]
 1 NOTE Слабое совпадение: возможно, брат Ивана и Тимофея Ивановичей (двор № 58): то же отчество, то же поколение. [
 2 CONC ? fedor-brothers]
@@ -2276,7 +2530,7 @@
 2 CONC н Давыдович (около 1845–1846) из ревизской сказки 1850 года; тогда он внук Устина или Давыда Евдокимовича Коса
 2 CONC ревых. [? ivanovichi-father]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/fedor-ivanovich.md
-0 @I90@ INDI
+0 @I99@ INDI
 1 NAME Агапия Спиридоновна /Косарева/
 2 GIVN Агапия Спиридоновна
 2 SURN Косарева
@@ -2287,9 +2541,9 @@
 2 DATE BET 1876 AND 1877
 2 SOUR @S76@
 3 QUAY 3
-1 FAMS @F37@
+1 FAMS @F38@
 1 NOTE https://github.com/kosarev/kosarev/blob/main/agapiya-spiridonovna.md
-0 @I91@ INDI
+0 @I100@ INDI
 1 NAME Агрипина Федоровна /Косарева/
 2 GIVN Агрипина Федоровна
 2 SURN Косарева
@@ -2300,15 +2554,15 @@
 2 DATE BET 1900 AND 1901
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F37@
+1 FAMC @F38@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Федор Иванович Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Агапия Спиридоновна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/agripina-fedorovna.md
-0 @I92@ INDI
+0 @I101@ INDI
 1 NAME Василий Федорович /Косарев/
 2 GIVN Василий Федорович
 2 SURN Косарев
@@ -2319,15 +2573,15 @@
 2 DATE 1906
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F37@
+1 FAMC @F38@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Федор Иванович Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Агапия Спиридоновна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/vasiliy-fedorovich.md
-0 @I93@ INDI
+0 @I102@ INDI
 1 NAME Клавдия Федоровна /Косарева/
 2 GIVN Клавдия Федоровна
 2 SURN Косарева
@@ -2338,15 +2592,15 @@
 2 DATE 1908
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F37@
+1 FAMC @F38@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Федор Иванович Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Агапия Спиридоновна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/klavdiya-fedorovna.md
-0 @I94@ INDI
+0 @I103@ INDI
 1 NAME Иван Иванович /Косарев/
 2 GIVN Иван Иванович
 2 SURN Косарев
@@ -2357,7 +2611,7 @@
 2 DATE BET 1862 AND 1863
 2 SOUR @S76@
 3 QUAY 3
-1 FAMS @F38@
+1 FAMS @F39@
 1 NOTE В 1910 году жил в Бобове, двор № 58 по исповедной ведомости, вместе с семьёй брата Тимофея. [confession-1910]
 1 NOTE Брат Тимофея Ивановича, жившего с семьёй в том же дворе. [confession-1910]
 1 NOTE Слабое совпадение: его двор, № 58, — следующий за двором № 57 Константина Устиновича; вероятно, соседи, возмож
@@ -2368,7 +2622,7 @@
 2 CONC н Давыдович (около 1845–1846) из ревизской сказки 1850 года; тогда он внук Устина или Давыда Евдокимовича Коса
 2 CONC ревых. [? ivanovichi-father]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/ivan-ivanovich.md
-0 @I95@ INDI
+0 @I104@ INDI
 1 NAME Агриппина Михайловна /Косарева/
 2 GIVN Агриппина Михайловна
 2 SURN Косарева
@@ -2379,9 +2633,9 @@
 2 DATE BET 1874 AND 1875
 2 SOUR @S76@
 3 QUAY 3
-1 FAMS @F38@
+1 FAMS @F39@
 1 NOTE https://github.com/kosarev/kosarev/blob/main/agrippina-mikhaylovna.md
-0 @I96@ INDI
+0 @I105@ INDI
 1 NAME Васса Ивановна /Косарева/
 2 GIVN Васса Ивановна
 2 SURN Косарева
@@ -2392,15 +2646,15 @@
 2 DATE BET 1895 AND 1896
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F38@
+1 FAMC @F39@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Иван Иванович Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Агриппина Михайловна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/vassa-ivanovna.md
-0 @I97@ INDI
+0 @I106@ INDI
 1 NAME Екатерина Ивановна /Косарева/
 2 GIVN Екатерина Ивановна
 2 SURN Косарева
@@ -2411,15 +2665,15 @@
 2 DATE BET 1897 AND 1898
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F38@
+1 FAMC @F39@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Иван Иванович Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Агриппина Михайловна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/ekaterina-ivanovna.md
-0 @I98@ INDI
+0 @I107@ INDI
 1 NAME Гавриил Иванович /Косарев/
 2 GIVN Гавриил Иванович
 2 SURN Косарев
@@ -2430,15 +2684,15 @@
 2 DATE BET 1899 AND 1900
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F38@
+1 FAMC @F39@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Иван Иванович Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Агриппина Михайловна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/gavriil-ivanovich.md
-0 @I99@ INDI
+0 @I108@ INDI
 1 NAME Иван Иванович /Косарев/
 2 GIVN Иван Иванович
 2 SURN Косарев
@@ -2449,15 +2703,15 @@
 2 DATE BET 1902 AND 1903
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F38@
+1 FAMC @F39@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Иван Иванович Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Агриппина Михайловна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/ivan-ivanovich-1902.md
-0 @I100@ INDI
+0 @I109@ INDI
 1 NAME Михаил Иванович /Косарев/
 2 GIVN Михаил Иванович
 2 SURN Косарев
@@ -2468,15 +2722,15 @@
 2 DATE 1906
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F38@
+1 FAMC @F39@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Иван Иванович Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Агриппина Михайловна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/mikhail-ivanovich.md
-0 @I101@ INDI
+0 @I110@ INDI
 1 NAME Мария Ивановна /Косарева/
 2 GIVN Мария Ивановна
 2 SURN Косарева
@@ -2487,15 +2741,15 @@
 2 DATE 1909
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F38@
+1 FAMC @F39@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Иван Иванович Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Агриппина Михайловна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/mariya-ivanovna.md
-0 @I102@ INDI
+0 @I111@ INDI
 1 NAME Тимофей Иванович /Косарев/
 2 GIVN Тимофей Иванович
 2 SURN Косарев
@@ -2506,13 +2760,13 @@
 2 DATE BET 1878 AND 1879
 2 SOUR @S76@
 3 QUAY 3
-1 FAMS @F39@
+1 FAMS @F40@
 1 NOTE Брат Ивана Ивановича («Тимофей, брат Ивана»); в 1910 году жил с семьёй в его дворе, № 58. [confession-1910]
 1 NOTE Слабое совпадение: его отец Иван — возможно, Иван Устинович (около 1843–1844 г. р.) или, менее вероятно, Ива
 2 CONC н Давыдович (около 1845–1846) из ревизской сказки 1850 года; тогда он внук Устина или Давыда Евдокимовича Коса
 2 CONC ревых. [? ivanovichi-father]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/timofey-ivanovich.md
-0 @I103@ INDI
+0 @I112@ INDI
 1 NAME Параскева Прокопьевна /Косарева/
 2 GIVN Параскева Прокопьевна
 2 SURN Косарева
@@ -2523,9 +2777,9 @@
 2 DATE BET 1879 AND 1880
 2 SOUR @S76@
 3 QUAY 3
-1 FAMS @F39@
+1 FAMS @F40@
 1 NOTE https://github.com/kosarev/kosarev/blob/main/paraskeva-prokopevna.md
-0 @I104@ INDI
+0 @I113@ INDI
 1 NAME Василий Тимофеевич /Косарев/
 2 GIVN Василий Тимофеевич
 2 SURN Косарев
@@ -2536,17 +2790,17 @@
 2 DATE BET 1901 AND 1902
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F39@
+1 FAMC @F40@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Тимофей Иванович Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Параскева Прокопьевна Косарева
 1 NOTE Слабое совпадение: возможно, это он — Василий Тимофеевич Косарев из Балаковского района, красноармеец, погибши
 2 CONC й в бою 5 января 1942 года и похороненный в Колпино. [? vasiliy-timofeevich-killed]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/vasiliy-timofeevich.md
-0 @I105@ INDI
+0 @I114@ INDI
 1 NAME Пелагея Тимофеевна /Косарева/
 2 GIVN Пелагея Тимофеевна
 2 SURN Косарева
@@ -2557,15 +2811,15 @@
 2 DATE BET 1903 AND 1904
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F39@
+1 FAMC @F40@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Тимофей Иванович Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Параскева Прокопьевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/pelageya-timofeevna.md
-0 @I106@ INDI
+0 @I115@ INDI
 1 NAME Александр Тимофеевич /Косарев/
 2 GIVN Александр Тимофеевич
 2 SURN Косарев
@@ -2576,15 +2830,15 @@
 2 DATE BET 1905 AND 1906
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F39@
+1 FAMC @F40@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Тимофей Иванович Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Параскева Прокопьевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/aleksandr-timofeevich.md
-0 @I107@ INDI
+0 @I116@ INDI
 1 NAME Мария Тимофеевна /Косарева/
 2 GIVN Мария Тимофеевна
 2 SURN Косарева
@@ -2595,15 +2849,15 @@
 2 DATE 1909
 2 SOUR @S76@
 3 QUAY 3
-1 FAMC @F39@
+1 FAMC @F40@
 1 SOUR @S76@
 2 QUAY 3
 2 NOTE Отец: Тимофей Иванович Косарев
-1 SOUR @S178@
+1 SOUR @S180@
 2 QUAY 1
 2 NOTE Мать: Параскева Прокопьевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/mariya-timofeevna.md
-0 @I108@ INDI
+0 @I117@ INDI
 1 NAME Прасковья Дмитриевна /Косарева/
 2 GIVN Прасковья Дмитриевна
 2 SURN Косарева
@@ -2617,23 +2871,23 @@
 2 SURN Плахина
 2 SOUR @S9@
 3 QUAY 3
-2 SOUR @S186@
+2 SOUR @S188@
 3 QUAY 3
 2 SOUR @S6@
 3 QUAY 1
 1 SEX F
 1 BIRT
 2 DATE BET 1878 AND 1909
-2 SOUR @S187@
+2 SOUR @S189@
 3 QUAY 1
 1 DEAT
 2 DATE 6 NOV 1936
-2 SOUR @S186@
+2 SOUR @S188@
 3 QUAY 3
 2 SOUR @S9@
 3 QUAY 3
 1 FAMS @F1@
-1 FAMS @F40@
+1 FAMS @F41@
 1 NOTE Вероятно, в 1924 году жила в с. Малая Быковка Балаковского района: там родилась её дочь Антонина. [malaya-byko
 2 CONC vka-family]
 1 NOTE Слабое совпадение: Плахины жили в Малой Быковке уже в 1835 году — семья № 51, Михаил Никитин Плахин (умер в 18
@@ -2641,13 +2895,13 @@
 2 CONC р в 1848) и Афанасия и внука Петра Ивлиева, с внуками и правнуками; Дмитрия среди них нет ни в 1850, ни в 185
 2 CONC 8 году — если её отец из этой семьи, он родился после 1858 года. [? plakhiny-1835]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/praskovya-plakhina.md
-0 @I109@ INDI
+0 @I118@ INDI
 1 NAME Павел Акимович /Косарев/
 2 GIVN Павел Акимович
 2 SURN Косарев
-2 SOUR @S189@
+2 SOUR @S191@
 3 QUAY 1
-2 SOUR @S190@
+2 SOUR @S192@
 3 QUAY 1
 2 SOUR @S146@
 3 QUAY 3
@@ -2655,7 +2909,7 @@
 3 QUAY 3
 2 SOUR @S117@
 3 QUAY 3
-2 SOUR @S191@
+2 SOUR @S193@
 3 QUAY 1
 1 SEX M
 1 BIRT
@@ -2667,18 +2921,18 @@
 3 QUAY 3
 2 SOUR @S117@
 3 QUAY 3
-2 SOUR @S191@
+2 SOUR @S193@
 3 QUAY 1
 1 DEAT
 2 DATE 1942
 2 PLAC под Сталинградом
-2 SOUR @S192@
+2 SOUR @S194@
 3 QUAY 1
-2 SOUR @S193@
+2 SOUR @S195@
 3 QUAY 1
 1 FAMC @F16@
-1 FAMS @F40@
 1 FAMS @F41@
+1 FAMS @F42@
 1 SOUR @S118@
 2 QUAY 1
 2 NOTE Отец: Аким Устинович Косарев
@@ -2708,7 +2962,7 @@
 1 NOTE Брат Ивана Акимовича и сын Акима Устиновича: оба брата — Акимовичи, Павел родился в Малой Быковке, где в 192
 2 CONC 4 году родилась дочь Ивана, Антонина. [? pavel-brother]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/pavel-akimovich.md
-0 @I110@ INDI
+0 @I119@ INDI
 1 NAME Ксения /Косарева/
 2 GIVN Ксения
 2 SURN Косарева
@@ -2717,7 +2971,7 @@
 1 SEX F
 1 FAMS @F17@
 1 NOTE https://github.com/kosarev/kosarev/blob/main/kseniya-kosareva.md
-0 @I111@ INDI
+0 @I120@ INDI
 1 NAME Антонина Ивановна /Косарева/
 2 GIVN Антонина Ивановна
 2 SURN Косарева
@@ -2749,23 +3003,23 @@
 2 QUAY 3
 2 NOTE Мать: Прасковья Дмитриевна Косарева
 1 NOTE https://github.com/kosarev/kosarev/blob/main/antonina-kosareva.md
-0 @I112@ INDI
+0 @I121@ INDI
 1 NAME Прасковья Акимовна /Путина/
 2 GIVN Прасковья Акимовна
 2 SURN Путина
-2 SOUR @S196@
+2 SOUR @S198@
 3 QUAY 1
 1 NAME Прасковья Акимовна /Косарева/
 2 TYPE birth
 2 GIVN Прасковья Акимовна
 2 SURN Косарева
-2 SOUR @S197@
+2 SOUR @S199@
 3 QUAY 3
-2 SOUR @S196@
+2 SOUR @S198@
 3 QUAY 1
 1 SEX F
 1 FAMC @F16@
-1 SOUR @S197@
+1 SOUR @S199@
 2 QUAY 3
 2 NOTE Отец: Аким Устинович Косарев
 1 NOTE Муж — Михаил Тимофеевич Путин. [myheritage-putin]
@@ -2774,28 +3028,28 @@
 1 NOTE Слабое совпадение: в 1910 году псаломщиком церкви в Бобове был Александр Яковлевич Путин (около 1869 г. р.); р
 2 CONC одство с её мужем не известно. [? putin-psalmist]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/praskovya-putina.md
-0 @I113@ INDI
+0 @I122@ INDI
 1 NAME Мария Петровна /Косарева/
 2 GIVN Мария Петровна
 2 SURN Косарева
-2 SOUR @S190@
+2 SOUR @S192@
 3 QUAY 1
 2 SOUR @S116@
 3 QUAY 3
 1 SEX F
 1 BIRT
 2 DATE BET 1896 AND 1926
-2 SOUR @S202@
+2 SOUR @S204@
 3 QUAY 1
-1 FAMS @F41@
+1 FAMS @F42@
 1 NOTE Разыскивала мужа, Павла Акимовича, живя в с. Малая Быковка Балаковского района Саратовской области. [pavel-mis
 2 CONC sing-report]
 1 NOTE https://github.com/kosarev/kosarev/blob/main/mariya-petrovna.md
 0 @F1@ FAM
 1 HUSB @I30@
-1 WIFE @I108@
+1 WIFE @I117@
 1 CHIL @I1@
-1 CHIL @I111@
+1 CHIL @I120@
 1 SOUR @S113@
 2 QUAY 1
 0 @F2@ FAM
@@ -2872,33 +3126,33 @@
 0 @F16@ FAM
 1 HUSB @I31@
 1 CHIL @I30@
-1 CHIL @I109@
-1 CHIL @I112@
+1 CHIL @I118@
+1 CHIL @I121@
 0 @F17@ FAM
 1 HUSB @I30@
-1 WIFE @I110@
+1 WIFE @I119@
 1 SOUR @S11@
 2 QUAY 3
 0 @F18@ FAM
 1 HUSB @I32@
-1 WIFE @I52@
+1 WIFE @I61@
 1 CHIL @I31@
-1 CHIL @I49@
-1 CHIL @I51@
+1 CHIL @I58@
+1 CHIL @I60@
 1 SOUR @S28@
 2 QUAY 3
 0 @F19@ FAM
 1 HUSB @I33@
 1 CHIL @I32@
 1 CHIL @I38@
-1 CHIL @I44@
+1 CHIL @I53@
 0 @F20@ FAM
 1 HUSB @I32@
-1 WIFE @I39@
-1 CHIL @I40@
-1 CHIL @I41@
-1 CHIL @I42@
-1 CHIL @I43@
+1 WIFE @I48@
+1 CHIL @I49@
+1 CHIL @I50@
+1 CHIL @I51@
+1 CHIL @I52@
 1 SOUR @S27@
 2 QUAY 3
 0 @F21@ FAM
@@ -2911,142 +3165,155 @@
 0 @F22@ FAM
 1 HUSB @I36@
 1 CHIL @I35@
+1 CHIL @I40@
+1 CHIL @I41@
 0 @F23@ FAM
 1 HUSB @I35@
 1 WIFE @I37@
+1 CHIL @I42@
+1 CHIL @I43@
+1 CHIL @I44@
+1 CHIL @I45@
+1 CHIL @I46@
+1 CHIL @I47@
 1 SOUR @S55@
 2 QUAY 3
 1 SOUR @S64@
 2 QUAY 3
 0 @F24@ FAM
-1 HUSB @I40@
-1 WIFE @I53@
-1 CHIL @I50@
-1 SOUR @S28@
+1 HUSB @I36@
+1 WIFE @I39@
+1 SOUR @S55@
 2 QUAY 3
 0 @F25@ FAM
-1 HUSB @I45@
-1 WIFE @I44@
-1 CHIL @I46@
-1 CHIL @I47@
-1 CHIL @I48@
-1 SOUR @S160@
-2 QUAY 1
+1 HUSB @I49@
+1 WIFE @I62@
+1 CHIL @I59@
+1 SOUR @S28@
+2 QUAY 3
 0 @F26@ FAM
-1 HUSB @I32@
-1 CHIL @I54@
-1 CHIL @I55@
-0 @F27@ FAM
 1 HUSB @I54@
-1 WIFE @I56@
+1 WIFE @I53@
+1 CHIL @I55@
+1 CHIL @I56@
 1 CHIL @I57@
+1 SOUR @S162@
+2 QUAY 1
+0 @F27@ FAM
+1 HUSB @I32@
+1 CHIL @I63@
 1 CHIL @I64@
-1 CHIL @I68@
-1 CHIL @I70@
-1 CHIL @I72@
+0 @F28@ FAM
+1 HUSB @I63@
+1 WIFE @I65@
+1 CHIL @I66@
 1 CHIL @I73@
 1 CHIL @I77@
-1 SOUR @S76@
-2 QUAY 3
-0 @F28@ FAM
-1 HUSB @I55@
-1 WIFE @I78@
 1 CHIL @I79@
-1 CHIL @I80@
 1 CHIL @I81@
+1 CHIL @I82@
+1 CHIL @I86@
 1 SOUR @S76@
 2 QUAY 3
 0 @F29@ FAM
-1 HUSB @I57@
-1 WIFE @I58@
-1 CHIL @I59@
-1 CHIL @I60@
-1 CHIL @I61@
-1 CHIL @I62@
-1 CHIL @I63@
+1 HUSB @I64@
+1 WIFE @I87@
+1 CHIL @I88@
+1 CHIL @I89@
+1 CHIL @I90@
 1 SOUR @S76@
 2 QUAY 3
 0 @F30@ FAM
-1 HUSB @I64@
-1 WIFE @I65@
-1 CHIL @I66@
-1 CHIL @I67@
+1 HUSB @I66@
+1 WIFE @I67@
+1 CHIL @I68@
+1 CHIL @I69@
+1 CHIL @I70@
+1 CHIL @I71@
+1 CHIL @I72@
+1 SOUR @S76@
+2 QUAY 3
+0 @F31@ FAM
+1 HUSB @I73@
+1 WIFE @I74@
+1 CHIL @I75@
+1 CHIL @I76@
 1 SOUR @S25@
 2 QUAY 3
 1 SOUR @S76@
 2 QUAY 3
-0 @F31@ FAM
-1 HUSB @I68@
-1 WIFE @I69@
-1 SOUR @S76@
-2 QUAY 3
 0 @F32@ FAM
-1 HUSB @I70@
-1 WIFE @I71@
+1 HUSB @I77@
+1 WIFE @I78@
 1 SOUR @S76@
 2 QUAY 3
 0 @F33@ FAM
-1 HUSB @I73@
-1 WIFE @I74@
-1 SOUR @S175@
-2 QUAY 3
-1 SOUR @S176@
-2 QUAY 1
-0 @F34@ FAM
-1 HUSB @I73@
-1 CHIL @I75@
-1 CHIL @I76@
-0 @F35@ FAM
 1 HUSB @I79@
-1 WIFE @I82@
+1 WIFE @I80@
 1 SOUR @S76@
 2 QUAY 3
-0 @F36@ FAM
-1 HUSB @I83@
-1 WIFE @I84@
-1 CHIL @I85@
-1 CHIL @I86@
-1 CHIL @I87@
-1 CHIL @I88@
+0 @F34@ FAM
+1 HUSB @I82@
+1 WIFE @I83@
+1 SOUR @S177@
+2 QUAY 3
 1 SOUR @S178@
 2 QUAY 1
-0 @F37@ FAM
-1 HUSB @I89@
-1 WIFE @I90@
-1 CHIL @I91@
-1 CHIL @I92@
-1 CHIL @I93@
+0 @F35@ FAM
+1 HUSB @I82@
+1 CHIL @I84@
+1 CHIL @I85@
+0 @F36@ FAM
+1 HUSB @I88@
+1 WIFE @I91@
 1 SOUR @S76@
 2 QUAY 3
-0 @F38@ FAM
-1 HUSB @I94@
-1 WIFE @I95@
+0 @F37@ FAM
+1 HUSB @I92@
+1 WIFE @I93@
+1 CHIL @I94@
+1 CHIL @I95@
 1 CHIL @I96@
 1 CHIL @I97@
-1 CHIL @I98@
-1 CHIL @I99@
+1 SOUR @S180@
+2 QUAY 1
+0 @F38@ FAM
+1 HUSB @I98@
+1 WIFE @I99@
 1 CHIL @I100@
 1 CHIL @I101@
+1 CHIL @I102@
 1 SOUR @S76@
 2 QUAY 3
 0 @F39@ FAM
-1 HUSB @I102@
-1 WIFE @I103@
-1 CHIL @I104@
+1 HUSB @I103@
+1 WIFE @I104@
 1 CHIL @I105@
 1 CHIL @I106@
 1 CHIL @I107@
+1 CHIL @I108@
+1 CHIL @I109@
+1 CHIL @I110@
 1 SOUR @S76@
 2 QUAY 3
 0 @F40@ FAM
-1 HUSB @I109@
-1 WIFE @I108@
-1 SOUR @S189@
-2 QUAY 1
+1 HUSB @I111@
+1 WIFE @I112@
+1 CHIL @I113@
+1 CHIL @I114@
+1 CHIL @I115@
+1 CHIL @I116@
+1 SOUR @S76@
+2 QUAY 3
 0 @F41@ FAM
-1 HUSB @I109@
-1 WIFE @I113@
-1 SOUR @S190@
+1 HUSB @I118@
+1 WIFE @I117@
+1 SOUR @S191@
+2 QUAY 1
+0 @F42@ FAM
+1 HUSB @I118@
+1 WIFE @I122@
+1 SOUR @S192@
 2 QUAY 1
 1 SOUR @S116@
 2 QUAY 3
@@ -4593,18 +4860,36 @@
 1 TEXT Вывод по летам: Евдоким Иванович — 21 год в 1782 году [levenskoe-1782] и 34 в 1795-м [sogalaev-1795], то ест
 2 CONC ь около 1760–1761 года рождения [aleksey-levinskoe].
 0 @S156@ SOUR
+1 TITL ? daughters-1816
+1 PUBL Иван
+1 TEXT Наблюдение: в сказке Левинского 1816 года среди однодворок — «Данилы Федорова жена Федосья Евдокимова», 20 ле
+2 CONC т (семья № 70), и «Гаврилы Ефимова вторая жена Федора Евдокимова», 35 лет (семья № 118) [levinskoe-1816]. Доче
+2 CONC рям Евдокима Иванова Федосье и Федоре в 1816 году было бы около 23 и 38 лет [sogalaev-1795] — у обеих на 3 год
+2 CONC а больше; а Евдокимов в Левенском было несколько (Евдоким Григорьев, Евдоким Борисов Титов, Евдоким Андрее
+2 CONC в и другие), так что совпадение — по одним именам. Гаврила Ефимов — может быть, тот, что был поезжанином на св
+2 CONC адьбе Мавры Евдокимовой в 1808 году [levenskoe-metrics-1806-1808].
+0 @S157@ SOUR
+1 TITL ? mavra-1808
+1 PUBL Иван
+1 TEXT Наблюдение: 17 июля 1808 года в Левенском «однодворец Алексей Максимов 25 лет» венчан «с однодворческою девко
+2 CONC ю Маврою Евдокимовою 20 лет дочерью того села однодворца Евдокима Иванова» (брак № 10) [levenskoe-metrics-1806
+2 CONC -1808]. У Евдокима Иванова в 1795 году две дочери Мавры — 8 и 6 лет [sogalaev-1795], в 1808 году им по счёту 2
+2 CONC 1 и 19, так что 20 лет подходят обеим; какая из них венчана, не видно. Какая из них — «Мавра Евдокимова», восп
+2 CONC риемница в Левенском в 1808 году вместе с «однодворцем Алексеем Евдоки[мовым]», братом [levenskoe-metrics-1806
+2 CONC -1808], — тоже.
+0 @S158@ SOUR
 1 TITL ? petr-ustinovich-birthplace
 1 PUBL Иван
 1 TEXT Наблюдение: Петр Устинович родился в 1829–1830 годах, а в ревизской сказке 1835 года записан в семье деда, Але
 2 CONC ксея Евдокимовича (№ 132) в Малой Быковке [revision-1835], без приписки о причислении; семья жила в селе с 181
 2 CONC 5–1816 годов или раньше [? arrival-range]. Значит, он, вероятно, родился в селе.
-0 @S157@ SOUR
+0 @S159@ SOUR
 1 TITL ? ivan-ustinovich-birthplace
 1 PUBL Иван
 1 TEXT Наблюдение: Иван Устинович родился в 1843–1844 годах, а в ревизской сказке 1850 года записан в семье деда, Але
 2 CONC ксея Евдокимовича (№ 141) в Малой Быковке [revision-1850], без приписки о причислении; семья жила в селе с 181
 2 CONC 5–1816 годов или раньше [? arrival-range]. Значит, он, вероятно, родился в селе.
-0 @S158@ SOUR
+0 @S160@ SOUR
 1 TITL ? akulina-1858
 1 PUBL Иван
 1 TEXT Слабое совпадение: в ревизской сказке 1858 года — «Лазаря Константинова жена Акулина Устинова», 25 лет, втора
@@ -4612,13 +4897,13 @@
 2 CONC 1858-list]. Акулине Устиновне Косаревой в 1850 году — 18(?) [revision-1850], в 1858-м было бы 26; в семье отц
 2 CONC а её в 1858 году нет [? absent-1858]. Если это она, то прочтение «18» в 1850 году верно. Но отчество Устино
 2 CONC в в селе носили и другие (например, Тарунтаевы), а фамилия не указана.
-0 @S159@ SOUR
+0 @S161@ SOUR
 1 TITL ? avdotya-ustinovna-birthplace
 1 PUBL Иван
 1 TEXT Наблюдение: Авдотья Устиновна родилась в 1841–1842 годах, а в ревизской сказке 1850 года записана в семье деда
 2 CONC , Алексея Евдокимовича (№ 141) в Малой Быковке [revision-1850], без приписки о причислении; семья жила в сел
 2 CONC е с 1815–1816 годов или раньше [? arrival-range]. Значит, она, вероятно, родилась в селе.
-0 @S160@ SOUR
+0 @S162@ SOUR
 1 TITL ? ustinya-gundorova
 1 PUBL Иван
 1 TEXT Вывод: в ревизских сказках 1850 и 1858 годов в семье Гундоровых — «Никифора Акимова жена Устинья Алексеева», 3
@@ -4628,7 +4913,7 @@
 2 CONC ой в 1850 году — 33, то есть тот же 1816–1817 год. Имя не частое, отчество и возраст совпадают; вероятно, эт
 2 CONC о она, вышедшая за Никифора Акимовича Гундорова (их сыновья родились с 1843–1844 года). Документа, где она наз
 2 CONC вана урождённой Косаревой, нет.
-0 @S161@ SOUR
+0 @S163@ SOUR
 1 TITL revision-1858-ustinya
 1 PUBL Иван
 1 TEXT Ревизская сказка 1858 года, тот же лист, что и для семьи № 126 [revision-1858] (л. 433 об. – 434, образ 42
@@ -4636,83 +4921,83 @@
 2 CONC веева от 1 жены сын: Никифор» — 33, 40, с сыновьями Дорофеем, Степаном и Сидором; «Никифора Акимова жена Устин
 2 CONC ья Алексеева» — 40. Копия: materials/revision-1858 (https://github.com/kosarev/kosarev/tree/main/materials/rev
 2 CONC ision-1858).
-0 @S162@ SOUR
+0 @S164@ SOUR
 1 TITL ? ustinya-alekseevna-birthplace
 1 PUBL Иван
 1 TEXT Наблюдение: Устинья Алексеевна родилась в 1816–1817 годах, а в ревизской сказке 1835 года записана в семье отц
 2 CONC а, Алексея Евдокимовича (№ 132) в Малой Быковке [revision-1835], без приписки о причислении; семья жила в сел
 2 CONC е с 1815–1816 годов или раньше [? arrival-range]. Значит, она, вероятно, родилась в селе.
-0 @S163@ SOUR
+0 @S165@ SOUR
 1 TITL ? dorofey-nikiforovich-birthplace
 1 PUBL Иван
 1 TEXT Наблюдение: Дорофей Никифорович родился в 1843–1844 годах, а в ревизской сказке 1850 года записан в семье деда
 2 CONC , Акима Матвеевича Гундорова (№ 130) в Малой Быковке [revision-1850-list], без приписки о причислении; семья ж
 2 CONC ила в селе уже в 1835 году (в сказке 1850 года у неё возрасты по сказке 1835 года) [revision-1850-list]. Значи
 2 CONC т, он, вероятно, родился в селе.
-0 @S164@ SOUR
+0 @S166@ SOUR
 1 TITL ? stepan-nikiforovich-birthplace
 1 PUBL Иван
 1 TEXT Наблюдение: Степан Никифорович родился в 1845–1846 годах, а в ревизской сказке 1850 года записан в семье деда
 2 CONC , Акима Матвеевича Гундорова (№ 130) в Малой Быковке [revision-1850-list], без приписки о причислении; семья ж
 2 CONC ила в селе уже в 1835 году (в сказке 1850 года у неё возрасты по сказке 1835 года) [revision-1850-list]. Значи
 2 CONC т, он, вероятно, родился в селе.
-0 @S165@ SOUR
+0 @S167@ SOUR
 1 TITL ? sidor-nikiforovich-birthplace
 1 PUBL Иван
 1 TEXT Наблюдение: Сидор Никифорович родился в 1857–1858 годах, а в ревизской сказке 1858 года записан в семье деда
 2 CONC , Акима Матвеевича Гундорова (№ 127) в Малой Быковке [revision-1858-ustinya], без приписки о причислении; семь
 2 CONC я жила в селе уже в 1835 году [revision-1850-list]. Значит, он, вероятно, родился в селе.
-0 @S166@ SOUR
+0 @S168@ SOUR
 1 TITL ? afimya-ustinovna-birthplace
 1 PUBL Иван
 1 TEXT Наблюдение: Афимья Устиновна родилась в 1854–1855 годах, а в ревизской сказке 1858 года записана в семье отца
 2 CONC , Устина Алексеевича (№ 126) в Малой Быковке [revision-1858], без приписки о причислении; семья жила в сел
 2 CONC е с 1815–1816 годов или раньше [? arrival-range]. Значит, она, вероятно, родилась в селе.
-0 @S167@ SOUR
+0 @S169@ SOUR
 1 TITL ? aleksandra-ustinovna-birthplace
 1 PUBL Иван
 1 TEXT Наблюдение: Александра Устиновна родилась в 1850 году, а в ревизской сказке 1850 года записана в семье деда, А
 2 CONC лексея Евдокимовича (№ 141) в Малой Быковке [revision-1850], без приписки о причислении; семья жила в селе с 1
 2 CONC 815–1816 годов или раньше [? arrival-range]. Значит, она, вероятно, родилась в селе.
-0 @S168@ SOUR
+0 @S170@ SOUR
 1 TITL ? anastasiya-zheludkova
 1 PUBL Иван
 1 TEXT Слабое совпадение: жена Василия Устиновича — Анастасия Трофимовна, около 1855–1856 г. р. [confession-1910]; ср
 2 CONC еди однодворцев — совладельцев земли около 1833 года — «Трофим Алексеев Желудков» [bobovo-article]. По возраст
 2 CONC у он мог быть её отцом, если родился около 1800–1815 годов; но Трофим — не редкое имя.
-0 @S169@ SOUR
+0 @S171@ SOUR
 1 TITL ? trofim-zheludkov-1835
 1 PUBL Иван
 1 TEXT Наблюдение: в ревизской сказке 1835 года — однодворец «Родион Алексеев Желудков», 61 год, и его брат Трофим, 3
 2 CONC 7 лет, то есть около 1798 года рождения, с женой и тремя дочерьми [revision-1835-list]; вероятно, это Трофим А
 2 CONC лексеев Желудков из списка однодворцев — совладельцев земли около 1833 года [bobovo-article]. Анастасия Трофим
 2 CONC овна родилась около 1855–1856 годов [confession-1910]; если она его дочь, ему тогда было около 57 лет.
-0 @S170@ SOUR
+0 @S172@ SOUR
 1 TITL ? vasiliy-children-order
 1 PUBL Иван
 1 TEXT Вывод по порядку записи: в исповедной ведомости 1910 года дети Василия Устиновича записаны после его жены, Ана
 2 CONC стасии Трофимовны, ровесницы мужа [confession-1910]; старшему, Семену, — 35, ей — 54. Значит, вероятно, она и
 2 CONC х мать; но ведомость этого прямо не говорит.
-0 @S171@ SOUR
+0 @S173@ SOUR
 1 TITL ? children-order
 1 PUBL Иван
 1 TEXT Вывод по порядку записи: в исповедной ведомости 1910 года дети Семена и Алексея Васильевичей записаны сразу по
 2 CONC сле их жён — Анны Григорьевны и Анны Алексеевны [confession-1910]. Значит, вероятно, это их матери; но ведомос
 2 CONC ть этого прямо не говорит, и старшие дети могли быть и от прежних браков.
-0 @S172@ SOUR
+0 @S174@ SOUR
 1 TITL ? aleksey-witness-1915
 1 PUBL Иван
 1 TEXT Слабое совпадение: «Алексей Косарев» — свидетель по жениху на венчании в Бобове 9 января 1915 года [kuznetsov-
 2 CONC registers] — вероятно, Алексей Васильевич: других Алексеев среди взрослых Косаревых Бобова в 1910 году нет, кр
 2 CONC оме его двухлетнего племянника [confession-1910].
-0 @S173@ SOUR
+0 @S175@ SOUR
 1 TITL ? anna-age
 1 PUBL Иван
 1 TEXT Наблюдение: при венчании в январе 1901 года Анне 17 лет [kuznetsov-registers], в исповедной ведомости 1910 год
 2 CONC а — 30 [confession-1910]; расхождение около 4 лет. Возраст невесты в метрической книге записывали со слов семь
 2 CONC и ко дню венчания, а исповедные ведомости часто переписывали возраст из года в год и округляли; поэтому 1883–1
 2 CONC 884, вероятно, точнее.
-0 @S174@ SOUR
+0 @S176@ SOUR
 1 TITL ? natalya-zhiganova
 1 PUBL Иван
 1 TEXT Слабое совпадение: жена Михаила Васильевича — Наталья Филипповна [confession-1910]; в 1918 году Михаил — свиде
@@ -4726,7 +5011,7 @@
 2 CONC новых (№ 136) Филиппа тоже нет — единственный внук Федора Яковлева, сын Михаила, записан с именем, читающимс
 2 CONC я как «Фимит» [revision-1858-list]; значит, Филипп из этой семьи родился бы после апреля 1858 года, что по воз
 2 CONC расту тоже возможно.
-0 @S175@ SOUR
+0 @S177@ SOUR
 1 TITL obd-egor
 1 PUBL Форум ВГД
 1 TEXT Ю. Б. Щеглов, «Трофейные немецкие документы по учету военнопленных и работа с ними в Государственном архиве но
@@ -4746,45 +5031,45 @@
 2 CONC ьевича Косарева было два сына: Василий Егорович (это старший сын, он является участником Великой Отечественно
 2 CONC й войны, ныне проживает в г. Ершове Саратовской области) и Петр Егорович (умер в 1996 г.).» Немецкие учётные к
 2 CONC арточки — ГАНИСО, ф. Р-6210, оп. 1 «Т», д. 46/56.
-0 @S176@ SOUR
+0 @S178@ SOUR
 1 TITL ? egor-identity
 1 PUBL Иван
 1 TEXT Отождествление: Георгий Васильевич Косарев, 16 лет, в 1910 году — в Бобове, в семье Василия Устиновича [confes
 2 CONC sion-1910], — вероятно, Егор Васильевич Косарев, родившийся 23 апреля 1892 года в Бобове [obd-egor]. Егор — на
 2 CONC родная форма имени Георгий; то же отчество и то же небольшое село; возраст расходится на 1–2 года, что обычн
 2 CONC о для исповедных ведомостей. Других Георгиев и Егоров среди Косаревых Бобова в 1910 году нет.
-0 @S177@ SOUR
+0 @S179@ SOUR
 1 TITL ? konstantin-children-order
 1 PUBL Иван
 1 TEXT Вывод по порядку записи: в исповедной ведомости 1910 года дети Константина Устиновича записаны после его жены
 2 CONC , Ефросиньи Кондратьевны, ровесницы мужа [confession-1910]. Значит, вероятно, она их мать; но ведомость этог
 2 CONC о прямо не говорит.
-0 @S178@ SOUR
+0 @S180@ SOUR
 1 TITL ? children-order-1910
 1 PUBL Иван
 1 TEXT Вывод по порядку записи: в исповедной ведомости 1910 года в дворах № 4, 11 и 58 дети записаны после жён Григор
 2 CONC ия, Федора, Ивана и Тимофея [confession-1910]; жена Тимофея прямо названа «жена Тимофея», остальные — без поме
 2 CONC тки. Значит, вероятно, это их матери; но ведомость этого прямо не говорит. Клавдия Васильевна записана без пом
 2 CONC етки «жена», а отчество у неё то же, что у Григория, так что она может быть и его сестрой.
-0 @S179@ SOUR
+0 @S181@ SOUR
 1 TITL ? grigoriy-son
 1 PUBL Иван
 1 TEXT Слабое совпадение: Григорий Васильевич, около 1879 г. р. [confession-1910], мог быть сыном Василия Устиновича
 2 CONC : то же отчество и село, а по возрасту он приходится между Семеном (около 1875) и Алексеем (около 1881). Жил о
 2 CONC тдельным двором, № 4, как жили бы женатые сыновья, отделившиеся от отца.
-0 @S180@ SOUR
+0 @S182@ SOUR
 1 TITL ? fedor-brothers
 1 PUBL Иван
 1 TEXT Слабое совпадение: Иван Иванович (двор № 58) и Тимофей Иванович — братья [confession-1910]; Федор Иванович (дв
 2 CONC ор № 11) — тоже Иванович, того же поколения: родился около 1875 года, между ними. Возможно, он их брат.
-0 @S181@ SOUR
+0 @S183@ SOUR
 1 TITL ? fedor-wounded
 1 PUBL Иван
 1 TEXT Слабое совпадение: «Федор Косарев» из прихода Бобова, женатый, рядовой, ранен 26 августа 1914 года (именной сп
 2 CONC исок № 885 убитым, раненым и без вести пропавшим нижним чинам, с. 14149, по MyHeritage) — вероятно, Федор Иван
 2 CONC ович, единственный Федор среди Косаревых Бобова в 1910 году, женатый, около 1875 г. р. [confession-1910]. В 19
 2 CONC 14 году ему было бы около 39 лет — возраст ополченца или запасного.
-0 @S182@ SOUR
+0 @S184@ SOUR
 1 TITL ? ivanovichi-father
 1 PUBL Иван
 1 TEXT Слабое совпадение: отец Ивана (около 1862–1863 г. р.), Федора (около 1874–1875) и Тимофея (около 1878–1879) Ив
@@ -4796,34 +5081,34 @@
 2 CONC ти дворов записаны без фамилии [revision-1850-list]. В 1910 году двор Ивана Ивановича — по соседству с дворо
 2 CONC м Константина Устиновича [? yard-58]. Если отец — Иван Устинович, то Ивановичи — внуки Устина, двоюродные брат
 2 CONC ья детей Акима; если Иван Давыдович — внуки Давыда, троюродные.
-0 @S183@ SOUR
+0 @S185@ SOUR
 1 TITL ? yard-58
 1 PUBL Иван
 1 TEXT Слабое совпадение: двор № 58, Ивана Ивановича, записан в исповедной ведомости 1910 года сразу после двора № 57
 2 CONC , Константина Устиновича [confession-1910]. Нумерация дворов, вероятно, следует их расположению, так что семьи
 2 CONC , вероятно, жили рядом — возможно, как родственники.
-0 @S184@ SOUR
+0 @S186@ SOUR
 1 TITL ? ivan-witness-1901
 1 PUBL Иван
 1 TEXT Слабое совпадение: «БХ Иван Иванов Косарев» — свидетель по жениху на венчании Алексея Васильевича Косарева в 1
 2 CONC 901 году [kuznetsov-registers]; свидетелями по жениху часто бывали родственники. Вероятно, это Иван Иванович и
 2 CONC з двора № 58, около 1863 г. р. [confession-1910]: его сын Иван в 1901 году ещё не родился.
-0 @S185@ SOUR
+0 @S187@ SOUR
 1 TITL ? vasiliy-timofeevich-killed
 1 PUBL Иван
 1 TEXT Слабое совпадение: «КОСАРЕВ Василий Тимофеевич. Красноармеец. Погиб в бою 05 янв. 1942. Похоронен г. Колпино
 2 CONC » — в Книге памяти по Балаковскому району [? book-of-memory-nikolay]; в Бобове в 1910 году — Василий, 8 лет, с
 2 CONC ын Тимофея Ивановича Косарева [confession-1910]. Год рождения в книге не указан.
-0 @S186@ SOUR
+0 @S188@ SOUR
 1 TITL myheritage-match-viktor
 1 PUBL MyHeritage
 1 TEXT Совпадение при сопоставлении Виктора Косарева.
-0 @S187@ SOUR
+0 @S189@ SOUR
 1 TITL ? praskovya-birth
 1 PUBL Иван
 1 TEXT Предположение по дате рождения сына. Сын, Виктор Иванович Косарев, родился в 1923–1927 годах [? viktor-birth-e
 2 CONC stimate]. Если матери при его рождении было от 18 до 45 лет, она родилась в 1878–1909 годах.
-0 @S188@ SOUR
+0 @S190@ SOUR
 1 TITL ? plakhiny-1835
 1 PUBL Иван
 1 TEXT Слабое совпадение: Прасковья Дмитриевна — урождённая Плахина [myheritage-praskovya] [myheritage-match-viktor
@@ -4840,13 +5125,13 @@
 2 CONC н) и Кузьмой (дочь Авдотья); № 28 (№ 64) — Петр Ивлиев, 38, с сыновьями Яковом, Степаном, Тимофеем и Киреем
 2 CONC ; № 65 (№ 62) — Борис Абрамов, 32 (сын Сергей умер в 1853 году, родились Григорий и Иван). Дмитрия нет и в 185
 2 CONC 8 году: отец Прасковьи, если он из этой семьи, родился после апреля 1858 года. Родство с ними не известно.
-0 @S189@ SOUR
+0 @S191@ SOUR
 1 TITL ? pavel-wife-praskovya-version
 1 TEXT Источник? Версия: жена Павла Акимовича Косарева — Прасковья Дмитриевна Косарева.
-0 @S190@ SOUR
+0 @S192@ SOUR
 1 TITL ? pavel-wife-mariya-version
 1 TEXT Источник? Версия: жена Павла Акимовича Косарева — Мария Косарева.
-0 @S191@ SOUR
+0 @S193@ SOUR
 1 TITL ? book-of-memory-2-pavel
 1 PUBL https://pamyat-naroda.ru/heroes/memorial-chelovek_pechatnoi_knigi_pamyati406239842
 1 TEXT «Память народа»: КОСЫРЕВ Павел Акимович Печатная Книга Памяти Дата рождения: __.__.1896 Дата выбытия: __.11.19
@@ -4854,18 +5139,18 @@
 2 CONC : «КОСЫРЕВ Павел Акимович, род. 1896. Призван в Сов. Арм. 1941. Красноармеец. Пропал без вести нояб. 1941.» Ко
 2 CONC пия: materials/pavel-akimovich/00000563 (https://github.com/kosarev/kosarev/tree/main/materials/pavel-akimovic
 2 CONC h/00000563).
-0 @S192@ SOUR
+0 @S194@ SOUR
 1 TITL ? pavel-death-estimate
 1 PUBL Иван
 1 TEXT Предположение о годе гибели. Связь с семьёй прекратилась в августе 1942 года [pavel-missing-report]; пропал бе
 2 CONC з вести в 1942 году [pavel-missing-report], в декабре 1942 года по Книге памяти [book-of-memory-pavel]. По сем
 2 CONC ейному преданию, погиб под Сталинградом [? paper-tree]; Сталинградская битва шла с июля 1942 по февраль 1943 г
 2 CONC ода. Если он погиб вскоре после того, как прекратилась связь, то в 1942 году.
-0 @S193@ SOUR
+0 @S195@ SOUR
 1 TITL ? paper-tree
 1 PUBL Иван
 1 TEXT Бумажная версия генеалогического древа, предоставленная Мариной Косаревой.
-0 @S194@ SOUR
+0 @S196@ SOUR
 1 TITL pavel-comparison
 1 PUBL Иван
 1 TEXT Сопоставление семейных сведений с армейскими документами [pamyat-naroda-pavel] [pavel-missing-report] и Книго
@@ -4890,7 +5175,7 @@
 2 CONC port]. Вероятно, это повторная запись о том же человеке с ошибочными датами: имя, отчество, год рождения и рай
 2 CONC он совпадают. В тексте записи Книги памяти на сайте «Малая Выковка» [book-of-memory-pavel] — ошибка распознава
 2 CONC ния: в книге напечатано «Малая Быковка».
-0 @S195@ SOUR
+0 @S197@ SOUR
 1 TITL surname-overview
 1 PUBL Форум ВГД
 1 TEXT Обзор фамилии: «2. Восточная ветвь (Поволжская). Движение и распространение фамилии шло с Северо-Запада на Юго
@@ -4900,38 +5185,38 @@
 2 CONC ождения: - Подмосковье-Рязань - ответвление Южной ветви - Новгородская Земля. … В настоящее время фамилия наиб
 2 CONC олее распространена на территории Поволжья (Мордовия, Самарская, Ульяновская, Саратовская области), а такж
 2 CONC е в Рязанской, Воронежской, Липецкой, Тамбовской, Пензенской областях.»
-0 @S196@ SOUR
+0 @S198@ SOUR
 1 TITL ? tereshchenko-answer
 1 PUBL Иван
 1 TEXT Ответ Евгения Терещенко [tereshchenko]: «У Ивана Акимовича Косарева сестра Прасковья Акимовна Путина. Думаю, э
 2 CONC то часть дерева из MyHeritage.»
-0 @S197@ SOUR
+0 @S199@ SOUR
 1 TITL praskovya-sister
 1 PUBL Иван
 1 TEXT Вывод: как сестра Ивана Акимовича Косарева [? tereshchenko-answer], Прасковья Акимовна — дочь Акима Устинович
 2 CONC а Косарева, урождённая Косарева.
-0 @S198@ SOUR
+0 @S200@ SOUR
 1 TITL myheritage-putin
 1 TEXT MyHeritage: муж Прасковьи Акимовны Путиной — Михаил Тимофеевич Путин.
-0 @S199@ SOUR
+0 @S201@ SOUR
 1 TITL putina-marriage
 1 PUBL Иван
 1 TEXT Наблюдение: Путины были среди государственных крестьян Малой Быковки [putins-post], а Косаревы, вероятно, жил
 2 CONC и там же [pavel-missing-report] [myheritage-antonina]. Поэтому вероятно, что муж Прасковьи Акимовны был из тог
 2 CONC о же села.
-0 @S200@ SOUR
+0 @S202@ SOUR
 1 TITL putins-post
 1 PUBL Форум ВГД
 1 TEXT «это село МАЛАЯ БЫКОВКА Николаевского уезда Саратовской губернии -- в ней указаны государственные крестьян
 2 CONC е в том числе и ПУТИНЫ -- значительная часть этих крестьян выходцы выходцы из Тульской губернии --- еще один г
 2 CONC осударственный крестьянин АЛЕКСЕЙ АКИМОВ (ич) ПУТИН - так же по этому селу»
-0 @S201@ SOUR
+0 @S203@ SOUR
 1 TITL ? putin-psalmist
 1 PUBL Иван
 1 TEXT Слабое совпадение: в 1910 году псаломщиком Николаевской церкви Бобова был Александр Яковлевич Путин, 41 года [
 2 CONC confession-1910], а Прасковья Акимовна вышла замуж за Михаила Тимофеевича Путина [myheritage-putin]. Путины жи
 2 CONC ли в Малой Быковке [putins-post]; родство псаломщика с её мужем не известно.
-0 @S202@ SOUR
+0 @S204@ SOUR
 1 TITL ? mariya-birth
 1 PUBL Иван
 1 TEXT Предположение по дате рождения и судьбе мужа. Была женой Павла Акимовича Косарева в 1942 году [pavel-missing-r

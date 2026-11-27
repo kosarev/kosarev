@@ -1588,6 +1588,28 @@ lab, DGS 7563664.}
 142 и 146 «переселились(?)» по другим, недочитанным отметкам, с упоминанием
 уезда.}
 
+{unreliable_source::mavra-1808:{me}:
+Наблюдение: 17 июля 1808 года в Левенском «однодворец Алексей Максимов 25
+лет» венчан «с однодворческою девкою Маврою Евдокимовою 20 лет дочерью
+того села однодворца Евдокима Иванова» (брак № 10)
+{cite::levenskoe-metrics-1806-1808}. У Евдокима Иванова в 1795 году две
+дочери Мавры — 8 и 6 лет {cite::sogalaev-1795}, в 1808 году им по счёту 21
+и 19, так что 20 лет подходят обеим; какая из них венчана, не видно.
+Какая из них — «Мавра Евдокимова», восприемница в Левенском в 1808 году
+вместе с «однодворцем Алексеем Евдоки[мовым]», братом
+{cite::levenskoe-metrics-1806-1808}, — тоже.}
+
+{unreliable_source::daughters-1816:{me}:
+Наблюдение: в сказке Левинского 1816 года среди однодворок — «Данилы
+Федорова жена Федосья Евдокимова», 20 лет (семья № 70), и «Гаврилы Ефимова
+вторая жена Федора Евдокимова», 35 лет (семья № 118) {cite::levinskoe-1816}.
+Дочерям Евдокима Иванова Федосье и Федоре в 1816 году было бы около 23 и
+38 лет {cite::sogalaev-1795} — у обеих на 3 года больше; а Евдокимов в
+Левенском было несколько (Евдоким Григорьев, Евдоким Борисов Титов,
+Евдоким Андреев и другие), так что совпадение — по одним именам. Гаврила
+Ефимов — может быть, тот, что был поезжанином на свадьбе Мавры Евдокимовой
+в 1808 году {cite::levenskoe-metrics-1806-1808}.}
+
 {unreliable_source::odnodvortsy-origins:{me}:
 Наблюдение: однодворцы Малой Быковки по сказке 1835 года
 {cite::revision-1835} (их перечень по сказке 1834 года — у Cdtnf
@@ -3436,9 +3458,12 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 {record::sogalaev-1795 aleksey-levinskoe:evdokim-kosarev:
 {surname::Согалаев}
 {fact::В 1795 году — 34 года, с женой {link::anisya-sogalaeva:Анисьей}
-(записанной «Анна […]», 41 года) и детьми Алексеем, Ариной,
-Федорой и, рожденными после 1782 года, {link::lavrentiy-evdokimovich:Лаврентием}, Маврой, Татьяной, Маврой
-второй и Федосьей.}
+(записанной «Анна […]», 41 года) и детьми Алексеем,
+{link::fekla-evdokimovna:Ариной} (в 1782 году — Фекла),
+{link::fedora-evdokimovna:Федорой} и, рожденными после 1782 года,
+{link::lavrentiy-evdokimovich:Лаврентием}, {link::mavra-evdokimovna:Маврой},
+{link::tatyana-evdokimovna:Татьяной}, {link::mavra-evdokimovna-2:Маврой
+второй} и {link::fedosya-evdokimovna:Федосьей}.}
 }
 
 {record::levenskoe-1782 aleksey-levinskoe:evdokim-kosarev:
@@ -3572,6 +3597,155 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 для многих дворов Левенского; в Малой Быковке дворы этого рода записаны под
 разными фамилиями (Косаревы, Бычковы и другие), как и у большинства
 переселенцев.}
+}
+
+{record::levenskoe-1782:domna-sogalaeva:
+{first_name::Домна}
+{patronym::Дорофеевна}
+{surname::Согалаева}
+{partner::ivan-sogalaev}
+{birth_date::{between::{date::1723}:{date::1724}}}
+{residence::{date::1782}:{link::levenskoe:с. Левенское}}
+{fact::В 1782 году — «У него ж Ивана вторая жена Домна Дорофеева того ж села
+однодворческая дочь», 58 лет.}
+}
+
+{record::sogalaev-1795:domna-sogalaeva:
+{patronym::Захарьевна}
+{residence::{date::1795}:{link::levenskoe:с. Левенское}}
+{fact::В 1795 году — «У него жена Домна Захарьева(?)», 7… лет: отчество
+читается неуверенно и расходится со сказкой 1782 года.}
+}
+
+{record::levenskoe-1782:avdotya-ivanovna:
+{first_name::Авдотья}
+{patronym::Ивановна}
+{surname::Согалаева}
+{father::ivan-sogalaev}
+{birth_date::{between::{date::1747}:{date::1749}}}
+{residence::{date::1782}:{link::levenskoe:с. Левенское}}
+{fact::В 1782 году — «дочери девки Авдотья», 15 лет по ревизии 1763 года и 33
+в 1782 году.}
+}
+
+{record::sogalaev-1795:avdotya-ivanovna:
+{residence::{date::1795}:{link::levenskoe:с. Левенское}}
+{fact::В 1795 году — «Дочь Авдотья», 33(?) и 4… лет, по-прежнему в семье отца.}
+}
+
+{record::levenskoe-1782:katerina-ivanovna:
+{first_name::Катерина}
+{patronym::Ивановна}
+{surname::Согалаева}
+{father::ivan-sogalaev}
+{birth_date::{between::{date::1756}:{date::1757}}}
+{fact::6 лет по ревизии 1763 года; к 1782 году «выдана в замужство того ж села за
+однодворца».}
+}
+
+{record::levenskoe-1782:fekla-evdokimovna:
+{first_name::Фекла}
+{patronym::Евдокимовна}
+{surname::Согалаева}
+{father::evdokim-kosarev}
+{mother::anisya-sogalaeva}
+{birth_date::{between::{date::1775}:{date::1776}}}
+{residence::{date::1782}:{link::levenskoe:с. Левенское}}
+{fact::В 1782 году — «дочери Фекла», 6 лет.}
+}
+
+{record::sogalaev-1795:fekla-evdokimovna:
+{first_name::Арина}
+{residence::{date::1795}:{link::levenskoe:с. Левенское}}
+{fact::В 1795 году — «Дочь Арина», 6 лет по ревизии 1782 года и 1… в 1795-м: на
+месте Феклы 1782 года, тех же лет, так что одно из имён записано неверно.}
+}
+
+{record::levenskoe-1782:fedora-evdokimovna:
+{first_name::Федора}
+{patronym::Евдокимовна}
+{surname::Согалаева}
+{father::evdokim-kosarev}
+{mother::anisya-sogalaeva}
+{birth_date::{between::{date::1777}:{date::1778}}}
+{residence::{date::1782}:{link::levenskoe:с. Левенское}}
+{fact::В 1782 году — «Федора», 4 года.}
+}
+
+{record::sogalaev-1795:fedora-evdokimovna:
+{residence::{date::1795}:{link::levenskoe:с. Левенское}}
+{fact::В 1795 году — «Федора», 4 года по ревизии 1782 года и 17 в 1795-м.}
+}
+
+{record::daughters-1816:fedora-evdokimovna:
+{fact::Слабое совпадение: «Гаврилы Ефимова вторая жена Федора Евдокимова», 35
+лет, в Левинском в 1816 году (семья № 118).}
+}
+
+{record::sogalaev-1795:mavra-evdokimovna:
+{first_name::Мавра}
+{patronym::Евдокимовна}
+{surname::Согалаева}
+{father::evdokim-kosarev}
+{mother::anisya-sogalaeva}
+{birth_date::{between::{date::1786}:{date::1787}}}
+{residence::{date::1795}:{link::levenskoe:с. Левенское}}
+{fact::В 1795 году — «Мавра», 8 лет, родившаяся после ревизии 1782 года.}
+}
+
+{record::mavra-1808:mavra-evdokimovna:
+{fact::Она или младшая сестра, {link::mavra-evdokimovna-2:Мавра вторая}, 17 июля
+1808 года, 20 лет, венчалась в Левенском с однодворцем Алексеем
+Максимовым, 25 лет.}
+}
+
+{record::sogalaev-1795:mavra-evdokimovna-2:
+{first_name::Мавра}
+{patronym::Евдокимовна}
+{surname::Согалаева}
+{father::evdokim-kosarev}
+{mother::anisya-sogalaeva}
+{birth_date::{between::{date::1788}:{date::1789}}}
+{residence::{date::1795}:{link::levenskoe:с. Левенское}}
+{fact::В 1795 году — «Мавра вторая», 6 лет.}
+}
+
+{record::mavra-1808:mavra-evdokimovna-2:
+{fact::Она или старшая сестра, {link::mavra-evdokimovna:Мавра}, 17 июля 1808
+года, 20 лет, венчалась в Левенском с однодворцем Алексеем Максимовым, 25
+лет.}
+}
+
+{record::sogalaev-1795:tatyana-evdokimovna:
+{first_name::Татьяна}
+{patronym::Евдокимовна}
+{surname::Согалаева}
+{father::evdokim-kosarev}
+{mother::anisya-sogalaeva}
+{birth_date::{between::{date::1787}:{date::1788}}}
+{residence::{date::1795}:{link::levenskoe:с. Левенское}}
+{fact::В 1795 году — «Татьяна», 7 лет.}
+}
+
+{record::levenskoe-metrics-1806-1808 aleksey-levinskoe:tatyana-evdokimovna:
+{fact::В июле 1806 года, по-видимому, восприемница дочери брата Алексея,
+Иулиты: «однодворческая Татьяна Евдакимова».}
+}
+
+{record::sogalaev-1795:fedosya-evdokimovna:
+{first_name::Федосья}
+{patronym::Евдокимовна}
+{surname::Согалаева}
+{father::evdokim-kosarev}
+{mother::anisya-sogalaeva}
+{birth_date::{between::{date::1792}:{date::1793}}}
+{residence::{date::1795}:{link::levenskoe:с. Левенское}}
+{fact::В 1795 году — «Федосья», 2 лет.}
+}
+
+{record::daughters-1816:fedosya-evdokimovna:
+{fact::Слабое совпадение: «Данилы Федорова жена Федосья Евдокимова», 20 лет, в
+Левинском в 1816 году (семья № 70).}
 }
 
 {record::levenskoe-metrics-1806-1808 aleksey-levinskoe:iulita-alekseevna:

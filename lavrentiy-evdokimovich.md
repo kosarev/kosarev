@@ -5,8 +5,14 @@
 **Отец:**
 - [Евдоким Иванович Согалаев](evdokim-kosarev.md)<sup>[1](#brothers-1795), [2](#sogalaev-1795)</sup> (р. 1760–1761, ум. 1801)
 
-**Братья:**
+**Братья и сестры:**
+- [Фекла Евдокимовна Согалаева](fekla-evdokimovna.md)<sup>[1](#brothers-1795), [2](#sogalaev-1795), [3](#levenskoe-1782)</sup> (р. 1775–1776)
+- [Федора Евдокимовна Согалаева](fedora-evdokimovna.md)<sup>[1](#brothers-1795), [2](#sogalaev-1795), [3](#levenskoe-1782)</sup> (р. 1777–1778)
 - [Алексей Евдокимович Косарев](aleksey-evdokimovich.md)<sup>[1](#brothers-1795), [2](#sogalaev-1795), [3](#levenskoe-1782), [4](#levinskoe-1811), [5](#aleksey-levinskoe)</sup> (р. 1780–1781, ум. 1850)
+- [Мавра Евдокимовна Согалаева](mavra-evdokimovna.md)<sup>[1](#brothers-1795), [2](#sogalaev-1795)</sup> (р. 1786–1787)
+- [Татьяна Евдокимовна Согалаева](tatyana-evdokimovna.md)<sup>[1](#brothers-1795), [2](#sogalaev-1795)</sup> (р. 1787–1788)
+- [Мавра Евдокимовна Согалаева](mavra-evdokimovna-2.md)<sup>[1](#brothers-1795), [2](#sogalaev-1795)</sup> (р. 1788–1789)
+- [Федосья Евдокимовна Согалаева](fedosya-evdokimovna.md)<sup>[1](#brothers-1795), [2](#sogalaev-1795)</sup> (р. 1792–1793)
 - [Давыд Евдокимович Косарев](davyd-evdokimovich.md)<sup>[1](#brothers-1795), [2](#sogalaev-1795), [6](#davyd-brother)</sup> (р. 1796–1798, ум. 1856)
 
 **Места:**

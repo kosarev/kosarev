@@ -15,8 +15,14 @@
 - [Устин Алексеевич Косарев](ustin-kosarev.md)<sup>[1](#revision-1835), [2](#revision-1850)</sup> (р. 1809–1810)
 - [Устинья Алексеевна Косарева](ustinya-alekseevna.md)<sup>[1](#revision-1835)</sup> (р. 1816–1817)
 
-**Братья:**
+**Братья и сестры:**
+- [Фекла Евдокимовна Согалаева](fekla-evdokimovna.md)<sup>[6](#levenskoe-1782), [8](#sogalaev-1795), [9](#levinskoe-1811), [5](#aleksey-levinskoe)</sup> (р. 1775–1776)
+- [Федора Евдокимовна Согалаева](fedora-evdokimovna.md)<sup>[6](#levenskoe-1782), [8](#sogalaev-1795), [9](#levinskoe-1811), [5](#aleksey-levinskoe)</sup> (р. 1777–1778)
+- [Мавра Евдокимовна Согалаева](mavra-evdokimovna.md)<sup>[6](#levenskoe-1782), [8](#sogalaev-1795), [9](#levinskoe-1811), [5](#aleksey-levinskoe)</sup> (р. 1786–1787)
+- [Татьяна Евдокимовна Согалаева](tatyana-evdokimovna.md)<sup>[6](#levenskoe-1782), [8](#sogalaev-1795), [9](#levinskoe-1811), [5](#aleksey-levinskoe)</sup> (р. 1787–1788)
 - [Лаврентий Евдокимович Согалаев](lavrentiy-evdokimovich.md)<sup>[6](#levenskoe-1782), [8](#sogalaev-1795), [9](#levinskoe-1811), [5](#aleksey-levinskoe), [10](#brothers-1795)</sup> (р. 1788–1789)
+- [Мавра Евдокимовна Согалаева](mavra-evdokimovna-2.md)<sup>[6](#levenskoe-1782), [8](#sogalaev-1795), [9](#levinskoe-1811), [5](#aleksey-levinskoe)</sup> (р. 1788–1789)
+- [Федосья Евдокимовна Согалаева](fedosya-evdokimovna.md)<sup>[6](#levenskoe-1782), [8](#sogalaev-1795), [9](#levinskoe-1811), [5](#aleksey-levinskoe)</sup> (р. 1792–1793)
 - [Давыд Евдокимович Косарев](davyd-evdokimovich.md)<sup>[6](#levenskoe-1782), [8](#sogalaev-1795), [9](#levinskoe-1811), [5](#aleksey-levinskoe), [11](#davyd-brother), [10](#brothers-1795)</sup> (р. 1796–1798, ум. 1856)
 
 **Места:**

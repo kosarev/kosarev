@@ -4,7 +4,12 @@
 
 **Умер:** 1800<sup>[3](#levinskoe-1811), [4](#aleksey-levinskoe)</sup>
 
-**Сын:**
+**Жена:**
+- [Домна Дорофеевна Согалаева](domna-sogalaeva.md)<sup>[1](#levenskoe-1782)</sup> (р. 1723–1724)
+
+**Дети:**
+- [Авдотья Ивановна Согалаева](avdotya-ivanovna.md)<sup>[1](#levenskoe-1782)</sup> (р. 1747–1749)
+- [Катерина Ивановна Согалаева](katerina-ivanovna.md)<sup>[1](#levenskoe-1782)</sup> (р. 1756–1757)
 - [Евдоким Иванович Согалаев](evdokim-kosarev.md)<sup>[1](#levenskoe-1782), [2](#sogalaev-1795), [3](#levinskoe-1811), [4](#aleksey-levinskoe)</sup> (р. 1760–1761, ум. 1801)
 
 **Места:**

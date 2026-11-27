@@ -5,6 +5,14 @@
 **Муж:**
 - [Евдоким Иванович Согалаев](evdokim-kosarev.md)<sup>[1](#levenskoe-1782), [2](#aleksey-levinskoe)</sup> (р. 1760–1761, ум. 1801)
 
+**Дети:**
+- [Фекла Евдокимовна Согалаева](fekla-evdokimovna.md)<sup>[1](#levenskoe-1782)</sup> (р. 1775–1776)
+- [Федора Евдокимовна Согалаева](fedora-evdokimovna.md)<sup>[1](#levenskoe-1782)</sup> (р. 1777–1778)
+- [Мавра Евдокимовна Согалаева](mavra-evdokimovna.md)<sup>[3](#sogalaev-1795)</sup> (р. 1786–1787)
+- [Татьяна Евдокимовна Согалаева](tatyana-evdokimovna.md)<sup>[3](#sogalaev-1795)</sup> (р. 1787–1788)
+- [Мавра Евдокимовна Согалаева](mavra-evdokimovna-2.md)<sup>[3](#sogalaev-1795)</sup> (р. 1788–1789)
+- [Федосья Евдокимовна Согалаева](fedosya-evdokimovna.md)<sup>[3](#sogalaev-1795)</sup> (р. 1792–1793)
+
 **Место:** 1782 — [с. Левенское](levenskoe.md)<sup>[1](#levenskoe-1782), [2](#aleksey-levinskoe)</sup>
 
 «Того ж села однодворческая дочь» — села Левенского; в 1782 году — 28 лет.<sup>[1](#levenskoe-1782), [2](#aleksey-levinskoe)</sup>

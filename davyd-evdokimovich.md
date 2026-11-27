@@ -20,9 +20,15 @@
 - [Иван Давыдович Косарев](ivan-davydovich.md)<sup>[2](#revision-1850-davyd)</sup> (р. 1845–1846)
 - [Ермолай Давыдович Косарев](ermolay-davydovich.md)<sup>[2](#revision-1850-davyd)</sup> (р. 1847–1848, ум. 1852)
 
-**Братья:**
+**Братья и сестры:**
+- [Фекла Евдокимовна Согалаева](fekla-evdokimovna.md)<sup>[3](#davyd-brother), [4](#brothers-1795), [6](#levenskoe-1782)</sup> (р. 1775–1776)
+- [Федора Евдокимовна Согалаева](fedora-evdokimovna.md)<sup>[3](#davyd-brother), [4](#brothers-1795), [6](#levenskoe-1782)</sup> (р. 1777–1778)
 - [Алексей Евдокимович Косарев](aleksey-evdokimovich.md)<sup>[3](#davyd-brother), [4](#brothers-1795), [6](#levenskoe-1782), [7](#sogalaev-1795), [8](#levinskoe-1811), [9](#aleksey-levinskoe)</sup> (р. 1780–1781, ум. 1850)
+- [Мавра Евдокимовна Согалаева](mavra-evdokimovna.md)<sup>[3](#davyd-brother), [4](#brothers-1795), [7](#sogalaev-1795)</sup> (р. 1786–1787)
+- [Татьяна Евдокимовна Согалаева](tatyana-evdokimovna.md)<sup>[3](#davyd-brother), [4](#brothers-1795), [7](#sogalaev-1795)</sup> (р. 1787–1788)
 - [Лаврентий Евдокимович Согалаев](lavrentiy-evdokimovich.md)<sup>[3](#davyd-brother), [4](#brothers-1795), [7](#sogalaev-1795)</sup> (р. 1788–1789)
+- [Мавра Евдокимовна Согалаева](mavra-evdokimovna-2.md)<sup>[3](#davyd-brother), [4](#brothers-1795), [7](#sogalaev-1795)</sup> (р. 1788–1789)
+- [Федосья Евдокимовна Согалаева](fedosya-evdokimovna.md)<sup>[3](#davyd-brother), [4](#brothers-1795), [7](#sogalaev-1795)</sup> (р. 1792–1793)
 
 **Места:**
 - 1811 — [с. Левинское](levenskoe.md)<sup>[8](#levinskoe-1811)</sup>

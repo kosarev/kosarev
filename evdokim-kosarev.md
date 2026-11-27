@@ -11,9 +11,19 @@
 - [Анисья Васильевна Согалаева](anisya-sogalaeva.md)<sup>[2](#levenskoe-1782), [5](#aleksey-levinskoe)</sup> (р. 1753–1754)
 
 **Дети:**
+- [Фекла Евдокимовна Согалаева](fekla-evdokimovna.md)<sup>[2](#levenskoe-1782)</sup> (р. 1775–1776)
+- [Федора Евдокимовна Согалаева](fedora-evdokimovna.md)<sup>[2](#levenskoe-1782)</sup> (р. 1777–1778)
 - [Алексей Евдокимович Косарев](aleksey-evdokimovich.md)<sup>[2](#levenskoe-1782), [3](#sogalaev-1795), [4](#levinskoe-1811), [5](#aleksey-levinskoe)</sup> (р. 1780–1781, ум. 1850)
+- [Мавра Евдокимовна Согалаева](mavra-evdokimovna.md)<sup>[3](#sogalaev-1795)</sup> (р. 1786–1787)
+- [Татьяна Евдокимовна Согалаева](tatyana-evdokimovna.md)<sup>[3](#sogalaev-1795)</sup> (р. 1787–1788)
 - [Лаврентий Евдокимович Согалаев](lavrentiy-evdokimovich.md)<sup>[7](#brothers-1795), [3](#sogalaev-1795)</sup> (р. 1788–1789)
+- [Мавра Евдокимовна Согалаева](mavra-evdokimovna-2.md)<sup>[3](#sogalaev-1795)</sup> (р. 1788–1789)
+- [Федосья Евдокимовна Согалаева](fedosya-evdokimovna.md)<sup>[3](#sogalaev-1795)</sup> (р. 1792–1793)
 - [Давыд Евдокимович Косарев](davyd-evdokimovich.md)<sup>[8](#davyd-brother), [7](#brothers-1795)</sup> (р. 1796–1798, ум. 1856)
+
+**Сестры:**
+- [Авдотья Ивановна Согалаева](avdotya-ivanovna.md)<sup>[2](#levenskoe-1782), [3](#sogalaev-1795), [4](#levinskoe-1811), [5](#aleksey-levinskoe)</sup> (р. 1747–1749)
+- [Катерина Ивановна Согалаева](katerina-ivanovna.md)<sup>[2](#levenskoe-1782), [3](#sogalaev-1795), [4](#levinskoe-1811), [5](#aleksey-levinskoe)</sup> (р. 1756–1757)
 
 **Места:**
 - 1782 — [с. Левенское](levenskoe.md)<sup>[2](#levenskoe-1782), [5](#aleksey-levinskoe)</sup>
@@ -21,7 +31,7 @@
 
 Однодворец села Левенского (Левинского) Одоевского уезда Тульской губернии.<sup>[2](#levenskoe-1782), [3](#sogalaev-1795), [4](#levinskoe-1811), [5](#aleksey-levinskoe)</sup>
 
-В 1795 году — 34 года, с женой [Анисьей](anisya-sogalaeva.md) (записанной «Анна […]», 41 года) и детьми Алексеем, Ариной, Федорой и, рожденными после 1782 года, [Лаврентием](lavrentiy-evdokimovich.md), Маврой, Татьяной, Маврой второй и Федосьей.<sup>[3](#sogalaev-1795), [5](#aleksey-levinskoe)</sup>
+В 1795 году — 34 года, с женой [Анисьей](anisya-sogalaeva.md) (записанной «Анна […]», 41 года) и детьми Алексеем, [Ариной](fekla-evdokimovna.md) (в 1782 году — Фекла), [Федорой](fedora-evdokimovna.md) и, рожденными после 1782 года, [Лаврентием](lavrentiy-evdokimovich.md), [Маврой](mavra-evdokimovna.md), [Татьяной](tatyana-evdokimovna.md), [Маврой второй](mavra-evdokimovna-2.md) и [Федосьей](fedosya-evdokimovna.md).<sup>[3](#sogalaev-1795), [5](#aleksey-levinskoe)</sup>
 
 В 1782 году — 21 год, с женой Анисьей Васильевной, сыном Алексеем, году, и дочерьми Феклой и Федорой.<sup>[2](#levenskoe-1782), [5](#aleksey-levinskoe)</sup>
 
