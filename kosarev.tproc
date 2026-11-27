@@ -3462,8 +3462,9 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 {link::fekla-evdokimovna:Ариной} (в 1782 году — Фекла),
 {link::fedora-evdokimovna:Федорой} и, рожденными после 1782 года,
 {link::lavrentiy-evdokimovich:Лаврентием}, {link::mavra-evdokimovna:Маврой},
-{link::tatyana-evdokimovna:Татьяной}, {link::mavra-evdokimovna-2:Маврой
-второй} и {link::fedosya-evdokimovna:Федосьей}.}
+{link::tatyana-evdokimovna:Татьяной}, ещё одной Маврой
+({link::mavra-evdokimovna-2:«Мавра вторая»}) и
+{link::fedosya-evdokimovna:Федосьей}.}
 }
 
 {record::levenskoe-1782 aleksey-levinskoe:evdokim-kosarev:
@@ -3690,11 +3691,12 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 {mother::anisya-sogalaeva}
 {birth_date::{between::{date::1786}:{date::1787}}}
 {residence::{date::1795}:{link::levenskoe:с. Левенское}}
-{fact::В 1795 году — «Мавра», 8 лет, родившаяся после ревизии 1782 года.}
+{fact::В 1795 году — «Мавра», 8 лет, родившаяся после ревизии 1782 года; её
+младшая сестра записана там «Мавра вторая».}
 }
 
 {record::mavra-1808:mavra-evdokimovna:
-{fact::Она или младшая сестра, {link::mavra-evdokimovna-2:Мавра вторая}, 17 июля
+{fact::Она или младшая сестра, {link::mavra-evdokimovna-2:«Мавра вторая»}, 17 июля
 1808 года, 20 лет, венчалась в Левенском с однодворцем Алексеем
 Максимовым, 25 лет.}
 }
@@ -3711,7 +3713,7 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 }
 
 {record::mavra-1808:mavra-evdokimovna-2:
-{fact::Она или старшая сестра, {link::mavra-evdokimovna:Мавра}, 17 июля 1808
+{fact::Она («Мавра вторая») или старшая сестра, {link::mavra-evdokimovna:«Мавра»}, 17 июля 1808
 года, 20 лет, венчалась в Левенском с однодворцем Алексеем Максимовым, 25
 лет.}
 }
