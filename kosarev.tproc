@@ -1,6 +1,14 @@
 #!/usr/bin/env tproc
 
-The Kosarev family research.
+The Kosarev family research: the data (sources and records, in Russian)
+and the code that generates the pages, one per person and place, the
+index of trees (index/README.md) and kosarev.ged.
+
+This file is a tproc script: https://github.com/kosarev/tproc/
+To rebuild everything:
+
+    pip install tproc
+    rm -f *.md && ./kosarev.tproc
 
 @me
 Иван
