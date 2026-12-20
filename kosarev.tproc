@@ -2297,6 +2297,20 @@ MyHeritage: муж Прасковьи Акимовны Путиной — Мих
 0. Имён, кроме домохозяина, на карточке нет. Копия и расшифровка:
 {material::egor-ivanovich/census-1897}.}
 
+{unreliable_source::innokentiy-egor-match:{me}:
+Слабое совпадение. Ида Иннокентьевна Проданова (Васильева) жила и работала
+в Мухоршибири {cite::shcherbakov-mama} {cite::teachers-1987}; её отец —
+Иннокентий Егорович Васильев {cite::myheritage-innokentiy}, родился,
+вероятно, в 1869–1907 годах {cite::innokentiy-birth}. В Мухоршибири жил
+крестьянин Егор (Георгий) Иванович Васильев, р. около 1853 года
+{cite::confession-1865-vasilev} {cite::census-1897-egor}; его дети записаны
+в 1889–1899 годах {cite::baptism-1889-artemiy} {cite::baptism-1899-agafya},
+а метрических книг 1901 и 1902 годов нет {cite::mukhorshibir-files}. Сын,
+родившийся около 1900–1903 годов, по возрасту подходит. Против: других
+Егоров Васильевых в Мухоршибири никто не искал; записи о рождении
+Иннокентия не найдено; родство не подтверждено ничем, кроме отчества и
+места.}
+
 {source::zags-1922-1925:{fedotov}:
 Поиск в книгах Мухоршибирского ЗАГСа: ф. р-2639, оп. 14, д. 1 — «Реестр
 записей рождений Мухоршибирской регистрационной камеры 1922 г.», 20 л.;
@@ -3400,6 +3414,11 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 {birth_date::{between::{date::1869}:{date::1907}}}
 }
 
+{record::innokentiy-egor-match:innokentiy-vasilev:
+{fact::Слабое совпадение: возможно, сын {link::egor-ivanovich:Егора (Георгия)
+Ивановича Васильева} из {link::mukhorshibir:Мухоршибири} (р. около 1853 года).}
+}
+
 {record::confession-1865-vasilev:ivan-petrovich-vasilev:
 {first_name::Иван}
 {patronym::Петрович}
@@ -3471,6 +3490,11 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 {residence::{date::1897}:{link::mukhorshibir:Мухоршибирь}}
 {fact::В 1897 году — домохозяин, крестьянин; в хозяйстве двое сыновей (8 и 6
 лет), жена (30 лет) и дочь (меньше года).}
+}
+
+{record::innokentiy-egor-match:egor-ivanovich:
+{fact::Слабое совпадение: возможно, отец {link::innokentiy-vasilev:Иннокентия
+Егоровича Васильева}, отца Иды Иннокентьевны Продановой.}
 }
 
 {record::confession-1865-vasilev:ustinya-ivanovna-vasileva:
