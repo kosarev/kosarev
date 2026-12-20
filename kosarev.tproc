@@ -1659,10 +1659,23 @@ lab, DGS 7563664.}
 исповедной росписи Левенского 1747 года {cite::confession-1747} — Иван
 Гаврилович Согалаев: та же деревня, лета сходятся (около 1726 года рождения;
 по ревизиям — 1727–1728 {cite::levenskoe-1782} {cite::sogalaev-1795}), и
-первая его жена, умершая в 1766 году, в сказке 1782 года — тоже «Федосья
-Федосеева» {cite::levenskoe-1782}. Другого Ивана Гаврилова в прочитанной
+первая его жена в сказке 1782 года — тоже «Федосья Федосеева», 38 лет по
+ревизии 1763 года (около 1725 года рождения, как и по росписи 1747 года),
+«умре в 1766 году» {cite::levenskoe-1782}. Другого Ивана Гаврилова в прочитанной
 части росписи нет (листы 81–84 ещё не прочитаны). «Игнатий Гаврилов», 16,
 записанный следом, — вероятно, его брат.}
+
+{source::ivan-patronym:{me}:
+Вывод из отчества «Иван Гаврилов» {cite::levenskoe-1782}
+{cite::confession-1747}: его отца звали Гаврила. В 1747 году отца при нём
+нет {cite::confession-1747}, так что, вероятно, к тому времени он умер.}
+
+{unreliable_source::ignatiy-brother:{me}:
+Вывод: «Игнатий Гаврилов», 16 лет, записан в 1747 году сразу за Иваном
+Гавриловым и его женой, в том же дворе {cite::confession-1747}, — вероятно,
+его младший брат, сын того же Гаврилы; в сказке 1782 года среди Согалаевых
+(«Согомаев(?)») Левенского — Иван, Емельян и Игнатий Гавриловы
+{cite::levenskoe-1782}. Против: родство в росписи не названо.}
 
 {source::levenskoe-1787:{url::https://ya.ru/archive/catalog/82e1bb3f-6e40-4d59-a16c-9f9849020d77}:
 Метрическая книга 1787 года села Левенского Одоевского уезда, церкви
@@ -4576,6 +4589,42 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 Ивана Гавриловича и в 1782, и в 1795 году — Дорофеева.}
 }
 
+{record::levenskoe-1782 confession-1747 ivan-1747:fedosya-fedoseevna:
+{first_name::Федосья}
+{patronym::Федосеевна}
+{partner::ivan-sogalaev}
+{fact::Первая жена Ивана Гавриловича: в сказке 1782 года — «У него жена
+Федосья Федосеева дочь», 38 лет по ревизии 1763 года, «умре в 1766 году».}
+}
+
+{record::confession-1747 ivan-1747:fedosya-fedoseevna:
+{birth_date::{between::{date::1725}:{date::1726}}}
+{residence::{date::1747}:{link::levenskoe:с. Левенское}}
+{fact::В 1747 году — «Жена его Федосья Федосеева», 21 год.}
+}
+
+{record::levenskoe-1782:fedosya-fedoseevna:
+{death_date::{date::1766}}
+}
+
+{record::ivan-patronym:gavrila-sogalaev:
+{first_name::Гаврила}
+}
+
+{record::ivan-patronym:ivan-sogalaev:
+{father::gavrila-sogalaev}
+}
+
+{record::confession-1747 ignatiy-brother:ignatiy-gavrilovich:
+{first_name::Игнатий}
+{patronym::Гаврилович}
+{father::gavrila-sogalaev}
+{birth_date::{between::{date::1730}:{date::1731}}}
+{residence::{date::1747}:{link::levenskoe:с. Левенское}}
+{fact::В 1747 году — «Игнатий Гаврилов», 16 лет, в одном дворе с Иваном
+Гавриловым.}
+}
+
 {record::levenskoe-1782:domna-sogalaeva:
 {first_name::Домна}
 {patronym::Дорофеевна}
@@ -7397,7 +7446,7 @@ class MarkdownWriter(object):
 
     # First names to tell the sex by when there is neither a patronym nor
     # a surname.
-    MALES = ('Артемий', 'Дмитрей', 'Наум', 'Пантелеймон', 'Федор')
+    MALES = ('Артемий', 'Гаврила', 'Дмитрей', 'Наум', 'Пантелеймон', 'Федор')
     FEMALES = ('Авдотья', 'Агафья', 'Арина', 'Варвара', 'Домника', 'Катерина', 'Лукерья', 'Настасья')
 
     # Tells whether a person is male by the patronym, or else by the
