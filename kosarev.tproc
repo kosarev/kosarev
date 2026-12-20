@@ -3262,6 +3262,9 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 {residence::{date::1987}:Мухоршибирь}
 {fact::В 1987 году — учитель труда Мухоршибирской школы, под фамилией
 Проданова; снята на августовском совещании учителей района.}
+{photo::ida-prodanova/teachers-1987/teachers-1987.jpg:
+Августовское совещание учителей района, 1987 год. Ида Иннокентьевна — на
+переднем плане, в центре.}
 }
 
 {record::myheritage-innokentiy:innokentiy-vasilev:
@@ -6259,6 +6262,26 @@ def fact(*text):
     return FieldValue('facts', pieces(rest(*text)))
 
 
+# A photograph of the subject, kept under materials/, with its caption
+# (text, possibly with links); shown after the facts.
+class Photo(object):
+    def __init__(self, path, caption):
+        self.path = 'materials/' + path
+        self.caption = caption
+
+    def __eq__(self, other):
+        return (isinstance(other, Photo) and
+                (self.path, self.caption) == (other.path, other.caption))
+
+    def __hash__(self):
+        return hash((self.path, self.caption))
+
+
+# {photo::path:caption}, the path under materials/.
+def photo(path, *caption):
+    return FieldValue('photos', Photo(text(path), pieces(rest(*caption))))
+
+
 # The id of the subject's father.
 def father(value):
     return FieldValue('father', content(value))
@@ -6574,9 +6597,16 @@ class MarkdownWriter(object):
             for v in residences:
                 f.write(f'- {self.__shown(v.value)}{refs(v)}\n')
 
-        # Facts come last, each a paragraph of its own.
+        # Facts come last, each a paragraph of its own, then the
+        # photographs, each with its caption below it.
         for v in p.fields.get('facts', []):
             f.write(f'\n{self.__shown(v.value)}{refs(v)}\n')
+        for v in p.fields.get('photos', []):
+            alt = ' '.join(''.join(x.text if isinstance(x, (Link, Material))
+                                   else str(x)
+                                   for x in v.value.caption).split())
+            f.write(f'\n![{alt}]({v.value.path})\n\n'
+                    f'{self.__shown(v.value.caption)}{refs(v)}\n')
 
         # Citations in the notes add more sources as they are written.
         f.write('\n## Источники\n')
@@ -6855,6 +6885,11 @@ class GedcomWriter(object):
         for v in p.fields.get('facts', []):
             self.__line(out, 1, 'NOTE', f'{self.__text(v.value)} '
                                         f'[{self.__ids(v.sources)}]')
+        for v in p.fields.get('photos', []):
+            self.__line(out, 1, 'NOTE',
+                        f'Фото: {self.__text(v.value.caption)} '
+                        f'({self.PAGES}{v.value.path}) '
+                        f'[{self.__ids(v.sources)}]')
         if not isinstance(p, PersonId):
             out.append(f'1 NOTE {self.PAGES}{p.id}.md')
 
