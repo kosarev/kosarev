@@ -56,6 +56,7 @@
         - ? [Степан Никифорович Гундоров](../stepan-nikiforovich.md) (р. 1845–1846)
         - ? [Сидор Никифорович Гундоров](../sidor-nikiforovich.md) (р. 1857–1858)
     - [Мавра Евдокимовна Согалаева](../mavra-evdokimovna.md) (р. 1786–1787)
+    - [Василий Евдокимович](../vasiliy-evdokimovich.md) (р. 1787)
     - [Татьяна Евдокимовна Согалаева](../tatyana-evdokimovna.md) (р. 1787–1788) — муж: [Василий Максимович Согалаев](../vasiliy-maksimovich-sogalaev.md)
     - [Лаврентий Евдокимович Согалаев](../lavrentiy-evdokimovich.md) (р. 1788–1789) — жена: [Федосья Евдокимовна](../fedosya-titova.md)
     - [Мавра Евдокимовна Согалаева](../mavra-evdokimovna-2.md) (р. 1788–1789)
