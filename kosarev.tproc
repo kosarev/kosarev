@@ -2242,6 +2242,61 @@ MyHeritage: муж Прасковьи Акимовны Путиной — Мих
 селение». Об отсутствующих книгах: «Книги за 1894, 1895, 1901, 1902
 отсутствуют».}
 
+{source::confession-1865-vasilev:{fedotov}:
+Исповедная ведомость Мухоршибирской Николаевской церкви 1865 года, ф. 282,
+оп. 1, д. 2091, л. 60 (в выписке — «дело 2097»; архив в выписке не назван).
+По выписке: «Мухоршибирское селение, государственные крестьяне, 1865 год
+№ 62 Иван Петрович Васильев 47 Жена Марфа Дмитриевна 36 Дети: Борис 18 Иван
+14 Егор 12 Феоктист 6 Устинья 8 Мать их Домна Федоровна 69».}
+
+{source::burial-1896-vasilev:{fedotov}:
+Метрическая книга Мухоршибирской Николаевской церкви 1896–1897 годов, ф. 83,
+оп. 1, д. 169, л. 34 об. По выписке: «23.02.1896 отпевание Крестьянин
+Мухоршибирского селения Иван Петрович Васильев 75 лет, от старости».}
+
+{source::baptism-1889-artemiy:{fedotov}:
+Метрическая книга Мухоршибирской Николаевской церкви 1888–1889 годов, ф. 83,
+оп. 1, д. 166, л. 96 об. По выписке (дата одна): «13.10.1889 сын Артемий
+Крестьянин Мухоршибирского селения Георгий Иванович Васильев и законная жена
+Фёкла Титовна, оба православные Восприемники: крестьянин Мухоршибирского
+селения Петр Алексеевич Белозеров и крестьянская дочь Акилина Павловна
+Белозерова».}
+
+{source::baptism-1891-varvara:{fedotov}:
+Метрическая книга Мухоршибирской Николаевской церкви 1890–1891 годов, ф. 83,
+оп. 1, д. 167, л. 98 об. По выписке (дата одна): «29.11.1891 дочь Варвара
+Крестьянин Мухоршибирского селения Феоктист Иванович Васильев и законная
+жена Евдокия Григорьевна, оба православные Восприемники: крестьянин Георгий
+Иванович Васильев и крестьянская дочь Параскева Ивановна Васильевна».}
+
+{source::baptism-1892-panteleymon:{fedotov}:
+Метрическая книга Мухоршибирской Николаевской церкви 1892–1893 годов, ф. 83,
+оп. 1, д. 168, л. 18 об. По выписке (дата одна): «23.07.1892 сын Пантелеймон
+Крестьянин Мухоршибирского селения Георгий Иванович Васильев и законная жена
+Фёкла Титовна, оба православные Восприемники: дьякон Мухоршибирской церкви
+Иван Афанасьевич Орлов и крестьянская дочь Акилина Павловна Белозерова».}
+
+{source::baptism-1897-domnika:{fedotov}:
+Метрическая книга Мухоршибирской Николаевской церкви 1896–1897 годов, ф. 83,
+оп. 1, д. 169, л. 50 об. По выписке (дата одна): «06.01.1897 дочь Домника
+Крестьянин Мухоршибирского селения Георгий Иванович Васильев и законная жена
+Фёкла Титовна, оба православные Восприемники: дьякон Мухоршибирской церкви
+Иван Афанасьевич Орлов и крестьянская дочь Вера Алексеевна Белозерова».}
+
+{source::baptism-1899-agafya:{fedotov}:
+Метрическая книга Мухоршибирской Николаевской церкви 1898–1900 годов, ф. 83,
+оп. 1, д. 170, л. 69 об. По выписке (дата одна): «18.01.1899 дочь Агафья
+Крестьянин Мухоршибирского селения Георгий Иванович Васильев и законная жена
+Фёкла Титовна, оба православные Восприемники: крестьянский сын Артемий
+Георгиевич Васильев и крестьянская дочь Вера Алексеевна Белозерова».}
+
+{source::census-1897-egor:{fedotov}:
+Перепись 1897 года, ведомость Мухоршибирской волости, ф. 1290, оп. 6, д. 351
+(архив в выписке не назван): карточка № 1234, «Домохозяин Васильевъ Егоръ
+Ивановъ», крестьянин; мужчины: «д» 43, «с» 8, «с» 6; женщины: «ж» 30, «д»
+0. Имён, кроме домохозяина, на карточке нет. Копия и расшифровка:
+{material::egor-ivanovich/census-1897}.}
+
 {source::zags-1922-1925:{fedotov}:
 Поиск в книгах Мухоршибирского ЗАГСа: ф. р-2639, оп. 14, д. 1 — «Реестр
 записей рождений Мухоршибирской регистрационной камеры 1922 г.», 20 л.;
@@ -3343,6 +3398,155 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 
 {record::innokentiy-birth:innokentiy-vasilev:
 {birth_date::{between::{date::1869}:{date::1907}}}
+}
+
+{record::confession-1865-vasilev:ivan-petrovich-vasilev:
+{first_name::Иван}
+{patronym::Петрович}
+{surname::Васильев}
+{birth_date::{between::{date::1817}:{date::1818}}}
+{partner::marfa-dmitrievna}
+{residence::{date::1865}:{link::mukhorshibir:Мухоршибирь}}
+{fact::Государственный крестьянин.}
+}
+
+{record::burial-1896-vasilev:ivan-petrovich-vasilev:
+{birth_date::{between::{date::1820}:{date::1821}}}
+{fact::Отпет 23 февраля 1896 года, 75 лет, «от старости».}
+}
+
+{record::confession-1865-vasilev:marfa-dmitrievna:
+{first_name::Марфа}
+{patronym::Дмитриевна}
+{birth_date::{between::{date::1828}:{date::1829}}}
+{residence::{date::1865}:{link::mukhorshibir:Мухоршибирь}}
+}
+
+{record::confession-1865-vasilev:domna-fedorovna:
+{first_name::Домна}
+{patronym::Федоровна}
+{birth_date::{between::{date::1795}:{date::1796}}}
+{residence::{date::1865}:{link::mukhorshibir:Мухоршибирь}}
+{fact::В исповедной ведомости 1865 года — в семье Ивана Петровича Васильева:
+«Мать их Домна Федоровна».}
+}
+
+{record::confession-1865-vasilev:boris-ivanovich-vasilev:
+{first_name::Борис}
+{patronym::Иванович}
+{surname::Васильев}
+{birth_date::{between::{date::1846}:{date::1847}}}
+{father::ivan-petrovich-vasilev}
+{mother::marfa-dmitrievna}
+{residence::{date::1865}:{link::mukhorshibir:Мухоршибирь}}
+}
+
+{record::confession-1865-vasilev:ivan-ivanovich-1851:
+{first_name::Иван}
+{patronym::Иванович}
+{surname::Васильев}
+{birth_date::{between::{date::1850}:{date::1851}}}
+{father::ivan-petrovich-vasilev}
+{mother::marfa-dmitrievna}
+{residence::{date::1865}:{link::mukhorshibir:Мухоршибирь}}
+}
+
+{record::confession-1865-vasilev:egor-ivanovich:
+{first_name::Егор}
+{patronym::Иванович}
+{surname::Васильев}
+{birth_date::{between::{date::1852}:{date::1853}}}
+{father::ivan-petrovich-vasilev}
+{mother::marfa-dmitrievna}
+{residence::{date::1865}:{link::mukhorshibir:Мухоршибирь}}
+}
+
+{record::baptism-1889-artemiy baptism-1892-panteleymon baptism-1897-domnika baptism-1899-agafya:egor-ivanovich:
+{first_name::Георгий}
+{partner::fekla-titovna}
+}
+
+{record::census-1897-egor:egor-ivanovich:
+{birth_date::{between::{date::1853}:{date::1854}}}
+{residence::{date::1897}:{link::mukhorshibir:Мухоршибирь}}
+{fact::В 1897 году — домохозяин, крестьянин; в хозяйстве двое сыновей (8 и 6
+лет), жена (30 лет) и дочь (меньше года).}
+}
+
+{record::confession-1865-vasilev:ustinya-ivanovna-vasileva:
+{first_name::Устинья}
+{patronym::Ивановна}
+{surname::Васильева}
+{birth_date::{between::{date::1856}:{date::1857}}}
+{father::ivan-petrovich-vasilev}
+{mother::marfa-dmitrievna}
+{residence::{date::1865}:{link::mukhorshibir:Мухоршибирь}}
+}
+
+{record::confession-1865-vasilev:feoktist-ivanovich:
+{first_name::Феоктист}
+{patronym::Иванович}
+{surname::Васильев}
+{birth_date::{between::{date::1858}:{date::1859}}}
+{father::ivan-petrovich-vasilev}
+{mother::marfa-dmitrievna}
+{residence::{date::1865}:{link::mukhorshibir:Мухоршибирь}}
+}
+
+{record::baptism-1891-varvara:feoktist-ivanovich:
+{partner::evdokiya-grigorevna}
+}
+
+{record::baptism-1891-varvara:evdokiya-grigorevna:
+{first_name::Евдокия}
+{patronym::Григорьевна}
+}
+
+{record::baptism-1891-varvara:varvara-feoktistovna:
+{first_name::Варвара}
+{birth_date::{date::1891:11:29}}
+{father::feoktist-ivanovich}
+{mother::evdokiya-grigorevna}
+{fact::Восприемники — крестьянин Георгий Иванович Васильев и крестьянская
+дочь Параскева Ивановна Васильева («Васильевна»).}
+}
+
+{record::baptism-1889-artemiy:fekla-titovna:
+{first_name::Фёкла}
+{patronym::Титовна}
+}
+
+{record::baptism-1889-artemiy:artemiy-egorovich:
+{first_name::Артемий}
+{birth_date::{date::1889:10:13}}
+{father::egor-ivanovich}
+{mother::fekla-titovna}
+}
+
+{record::baptism-1892-panteleymon:panteleymon-egorovich:
+{first_name::Пантелеймон}
+{birth_date::{date::1892:7:23}}
+{father::egor-ivanovich}
+{mother::fekla-titovna}
+}
+
+{record::baptism-1897-domnika:domnika-egorovna:
+{first_name::Домника}
+{birth_date::{date::1897:1:6}}
+{father::egor-ivanovich}
+{mother::fekla-titovna}
+}
+
+{record::baptism-1899-agafya:agafya-egorovna:
+{first_name::Агафья}
+{birth_date::{date::1899:1:18}}
+{father::egor-ivanovich}
+{mother::fekla-titovna}
+}
+
+{record::baptism-1899-agafya:artemiy-egorovich:
+{fact::В 1899 году, «крестьянский сын Артемий Георгиевич Васильев», —
+восприемник сестры Агафьи.}
 }
 
 {record::faina-birth:faina-polovtseva:
@@ -6478,8 +6682,8 @@ class MarkdownWriter(object):
 
     # First names to tell the sex by when there is neither a patronym nor
     # a surname.
-    MALES = ()
-    FEMALES = ('Лукерья',)
+    MALES = ('Артемий', 'Пантелеймон')
+    FEMALES = ('Агафья', 'Варвара', 'Домника', 'Лукерья')
 
     # Tells whether a person is male by the patronym, or else by the
     # surname, or else by the first name.
