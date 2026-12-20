@@ -6957,11 +6957,15 @@ class MarkdownWriter(object):
                  if n in p.fields]
         return f' ({", ".join(parts)})' if parts else ''
 
-    def __descendants(self, p, register):
-        found = set()
-        for c, v in self.__by_birth(p.children):
+    # The people a tree from the given person would show: they and their
+    # descendants, except those already shown and those below them.
+    def __unshown(self, p, shown):
+        if p in shown:
+            return set()
+        found = {p}
+        for c, v in p.children:
             if c not in found:
-                found |= {c} | self.__descendants(c, register)
+                found |= self.__unshown(c, shown)
         return found
 
     # A person of the index tree with their partners, and their children
@@ -6992,7 +6996,8 @@ class MarkdownWriter(object):
                                   mentioned)
 
     # The index: a tree for each earliest known ancestor, bigger trees
-    # first, so that each person is shown once, with most of their family;
+    # first (by the people each would show that no tree before it has
+    # shown), so that each person is shown once, with most of their family;
     # those mentioned as partners get no tree of their own, unless they
     # have children not shown yet. Then the places.
     def __write_index(self, f, register):
@@ -7002,8 +7007,6 @@ class MarkdownWriter(object):
                   if isinstance(p, Place)]
         roots = [p for p in people
                  if all(isinstance(q, PersonId) for q, v in p.parents)]
-        roots.sort(key=lambda p: (-len(self.__descendants(p, register)),
-                                  not self.male(p), self.__birth(p)))
         f.write('# Косаревы\n\n'
                 'Деревья — по самым ранним известным предкам; дети — под '
                 'родителями, по году рождения. «?» — связь с родителем, мужем '
@@ -7021,7 +7024,10 @@ class MarkdownWriter(object):
             f.write('\nМеста: ' + '; '.join(place(p) for p in places) +
                     '.\n')
         shown, mentioned = set(), set()
-        for p in roots:
+        while roots:
+            p = min(roots, key=lambda p: (-len(self.__unshown(p, shown)),
+                                          not self.male(p), self.__birth(p)))
+            roots.remove(p)
             if p in shown:
                 continue
             if p not in mentioned or any(c not in shown
