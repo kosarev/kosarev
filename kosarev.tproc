@@ -1766,6 +1766,13 @@ lab, DGS 7563664.}
 ревизию 1763 года, его нет — только Евдоким, Авдотья и Катерина
 {cite::levenskoe-1782}, — значит, вероятно, умер до 1763 года.}
 
+{unreliable_source::gavrilovy-brothers:{me}:
+Наблюдение: в 1749 и 1752 годах в одном дворе с Иваном Гавриловым записаны
+Елисей Гаврилов (21 и 21), Игнатий Гаврилов (20 и 19) и Фрол Гаврилов (10 и
+17) {cite::confession-1749} {cite::confession-1752}; в 1747 году Игнатий —
+в его дворе {cite::confession-1747}. Отчество и общий двор — возможно,
+братья Ивана, сыновья того же Гаврилы. Родство не названо.}
+
 {source::confession-1747-fedorov:{url::https://ya.ru/archive/catalog/c3a5c176-1dae-495a-bd4d-5e958e67e39a}:
 Исповедная роспись 1747 года церкви Николая Чудотворца села Левенского
 (ЦГА Москвы, ф. 205, оп. 5, д. 9; Яндекс.Архивы), л. 81 (скан 85), двор №
@@ -4708,6 +4715,11 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 {record::confession-1752:avdotya-ivanovna:
 {mother::fedosya-fedoseevna}
 {residence::{date::1752}:{link::levenskoe:с. Левенское}}
+}
+
+{record::gavrilovy-brothers:ivan-sogalaev:
+{fact::Возможно, братья — Елисей, Игнатий и Фрол Гавриловы, жившие с ним одним
+двором в 1749 и 1752 годах.}
 }
 
 {record::fedosya-mother:fedosya-fedoseevna:
