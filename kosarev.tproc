@@ -2374,6 +2374,10 @@ MyHeritage: муж Прасковьи Акимовны Путиной — Мих
 отцом Иннокентием Егоровичем, то в 1919–1921, 1923, 1926 или 1927 году —
 или родилась в другом месте.}
 
+{unreliable_source::old-tree:{me}:
+Старое дерево Ивана — его прежние записи (скрипты, 2021–2026 годы); откуда
+в них взяты даты, не записано.}
+
 {unreliable_source::innokentiy-birth:{me}:
 Предположение по дате рождения дочери.
 Дочь, Ида Иннокентьевна Проданова, родилась в 1919–1927 годах
@@ -3463,6 +3467,10 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 
 {record::innokentiy-birth:innokentiy-vasilev:
 {birth_date::{between::{date::1869}:{date::1907}}}
+}
+
+{record::old-tree:innokentiy-vasilev:
+{death_date::{date::1954}}
 }
 
 {record::innokentiy-egor-match:innokentiy-vasilev:
