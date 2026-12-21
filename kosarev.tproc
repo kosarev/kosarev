@@ -2832,8 +2832,8 @@ MyHeritage: муж Прасковьи Акимовны Путиной — Мих
 Другого Егора (Георгия) Ивановича среди Васильевых Мухоршибири в
 просмотренных документах нет {cite::vasilevy-egor-one}. Против: о Егорах
 Васильевых с другим отчеством это не говорит; записи о рождении Василия не
-найдено. Если Иннокентий Егорович — тоже сын Егора
-Ивановича {cite::innokentiy-egor-match}, они братья.}
+найдено. Иннокентий Егорович — сын Егора Ивановича
+{cite::innokentiy-birth-1903}, так что, если и Василий — его сын, они братья.}
 
 {unreliable_source::ida-surname-1987:{me}:
 Наблюдение. Её ученик, учившийся у неё в пятом классе около 1963 года,
@@ -2862,6 +2862,16 @@ MyHeritage: муж Прасковьи Акимовны Путиной — Мих
 выписываю всех Васильевых, проживающих в Мухоршибире, чтобы избежать
 ошибки.» Исповедных ведомостей позже 1865 года не сохранилось ни в архиве
 Бурятии, ни в архиве Читы.}
+
+{source::innokentiy-birth-1903:{fedotov}:
+Запись о рождении Иннокентия, найденная в метрической книге соседней с
+Мухоршибирью церкви за 1903 год (архив Бурятии, Улан-Удэ). Из письма
+Федотова от 21 декабря 2026 года: «рождение Иннокентия тоже нашел в мк
+соседней церкви за 1903 год. Родители подтвердились» — то есть Егор
+(Георгий) Иванович Васильев и Фёкла Титовна, которых он прежде назвал
+предполагаемыми родителями. Ни даты, ни церкви, ни восприемников он ещё не
+сообщил. Метрических книг самой Мухоршибири за 1901 и 1902 годы нет
+{cite::mukhorshibir-files}.}
 
 {unreliable_source::ida-birth-zags:{me}:
 Вывод из отсутствия записи. В книгах рождений Мухоршибирского ЗАГСа 1922
@@ -3963,17 +3973,15 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 {surname::Васильев}
 }
 
-{record::innokentiy-birth:innokentiy-vasilev:
-{birth_date::{between::{date::1869}:{date::1907}}}
+{record::innokentiy-birth-1903:innokentiy-vasilev:
+{birth_date::{date::1903}}
+{father::egor-ivanovich}
+{mother::fekla-titovna}
+{fact::Крещён в соседней с {link::mukhorshibir:Мухоршибирью} церкви.}
 }
 
 {record::old-tree:innokentiy-vasilev:
 {death_date::{date::1954}}
-}
-
-{record::innokentiy-egor-match:innokentiy-vasilev:
-{fact::Слабое совпадение: возможно, сын {link::egor-ivanovich:Егора (Георгия)
-Ивановича Васильева} из {link::mukhorshibir:Мухоршибири} (р. около 1853 года).}
 }
 
 {record::confession-1865-vasilev:ivan-petrovich-vasilev:
@@ -3989,12 +3997,6 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 {record::burial-1896-vasilev:ivan-petrovich-vasilev:
 {birth_date::{between::{date::1820}:{date::1821}}}
 {fact::Отпет 23 февраля 1896 года, 75 лет, «от старости».}
-}
-
-{record::innokentiy-egor-match:ivan-petrovich-vasilev:
-{fact::Слабое совпадение: возможно, дед {link::innokentiy-vasilev:Иннокентия
-Егоровича Васильева}, отца Иды Иннокентьевны Продановой, — через сына
-{link::egor-ivanovich:Егора (Георгия)}.}
 }
 
 {record::confession-1865-vasilev:marfa-dmitrievna:
@@ -4097,11 +4099,6 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 {record::vasiliy-egor-match:egor-ivanovich:
 {fact::Слабое совпадение: возможно, отец {link::vasiliy-egorovich-vasilev:Василия
 Егоровича Васильева} (р. около 1901–1902 годов).}
-}
-
-{record::innokentiy-egor-match:egor-ivanovich:
-{fact::Слабое совпадение: возможно, отец {link::innokentiy-vasilev:Иннокентия
-Егоровича Васильева}, отца Иды Иннокентьевны Продановой.}
 }
 
 {record::confession-1865-vasilev:ustinya-ivanovna-vasileva:
