@@ -4,8 +4,9 @@
 
 **Родилась:** между 1919 и 1927<sup>? [2](#ida-birth)</sup>
 
-**Отец:**
+**Родители:**
 - [Иннокентий Егорович Васильев](innokentiy-vasilev.md)<sup>[3](#myheritage-innokentiy)</sup> (р. 1903, ум. 1954)
+- [Домна Александровна Васильева](domna-vasileva.md)<sup>[1](#ivan)</sup> (р. 1903, ум. 1994)
 
 **Муж:**
 - [Борис Проданов](boris-prodanov.md)<sup>[1](#ivan)</sup>

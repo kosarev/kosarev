@@ -2872,6 +2872,12 @@ MyHeritage: муж Прасковьи Акимовны Путиной — Мих
 восприемники в письме не названы. Метрических книг самой Мухоршибири за
 1901 и 1902 годы нет {cite::mukhorshibir-files}.}
 
+{source::domna-birth-record:{fedotov}:
+Запись о рождении Домны в метрической книге (архив Бурятии, Улан-Удэ).
+Письмо от 21 декабря 2026 года: «Рождение Домны Александровны Клементьевой
+нашел, только у Александра отчество Терентьевич». Дата, церковь и имя
+матери в письме не названы.}
+
 {unreliable_source::ida-birth-zags:{me}:
 Вывод из отсутствия записи. В книгах рождений Мухоршибирского ЗАГСа 1922
 (реестр), 1924 и 1925 годов детей Иннокентия Егоровича Васильева нет
@@ -3926,6 +3932,35 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 
 {record::myheritage-innokentiy:ida-prodanova:
 {father::innokentiy-vasilev}
+}
+
+{record::ivan:domna-vasileva:
+{first_name::Домна}
+{patronym::Александровна}
+{surname::Васильева}
+{partner::innokentiy-vasilev}
+}
+
+{record::ivan:ida-prodanova:
+{mother::domna-vasileva}
+}
+
+{record::domna-birth-record:domna-vasileva:
+{first_name::Домна}
+{patronym::Александровна}
+{birth_surname::Клементьева}
+{father::aleksandr-klementev}
+}
+
+{record::old-tree:domna-vasileva:
+{birth_date::{date::1903:2:23}}
+{death_date::{date::1994:2:13}}
+}
+
+{record::domna-birth-record:aleksandr-klementev:
+{first_name::Александр}
+{patronym::Терентьевич}
+{surname::Клементьев}
 }
 
 {record::ivan:boris-prodanov:
