@@ -4923,6 +4923,13 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 {death_date::{date::1766}}
 }
 
+{record::revision-1762:fedosya-fedoseevna:
+{residence::{date::1762}:{link::levenskoe:с. Левенское}}
+{fact::В ревизии 1762 года — «Федосья Федосеева тридцати осми лет …
+уезду деревни Филкиной однодворческая дочь»; уезд — сокращение, «Калуж[ского]»
+или «того» (Одоевского), не прочитано.}
+}
+
 {record::ivan-patronym:gavrila-sogalaev:
 {first_name::Гаврила}
 }
@@ -4944,6 +4951,15 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 {father::gavrila-sogalaev}
 }
 
+{record::revision-1762:ivan-sogalaev:
+{residence::{date::1762}:{link::levenskoe:с. Левенское}}
+{fact::В ревизии 1762 года (сказка подана в 1764 году) — «Иван Гаврилов сын
+Соголаев», 17 лет по ревизии 1744 года, ныне 36, с женой Федосьей
+Федосеевой, 38, сыном Евдокимом, 3, и дочерьми Авдотьей, 15, и Катериной, 6;
+сын Андрей «отдан в рекруты в 764 году», другой Андрей, записанный в 1744
+году шести недель, «умре в 745 году».}
+}
+
 {record::confession-1749 confession-1752:ivan-sogalaev:
 {residence::{date::1749}:{link::levenskoe:с. Левенское}}
 {residence::{date::1752}:{link::levenskoe:с. Левенское}}
@@ -4963,8 +4979,19 @@ https://svrt.ru/lib/revizii_tul_gub.pdf). В ревизской сказке 179
 {fact::В 1752 году — «Дети их Андрей», 5 лет.}
 }
 
-{record::andrey-1763-absent:andrey-ivanovich-1747:
-{fact::Вероятно, умер до 1763 года: в ревизии 1763 года его у отца нет.}
+{record::revision-1762:andrey-ivanovich-1747:
+{fact::В ревизии 1762 года — сын Ивана Гаврилова, «рожденные после ревизии
+Андрей», «отдан в рекруты в 764 году» (над этим — «18»).}
+}
+
+{record::revision-1762:andrey-ivanovich-1744:
+{first_name::Андрей}
+{patronym::Иванович}
+{father::ivan-sogalaev}
+{birth_date::{date::1744}}
+{death_date::{date::1745}}
+{fact::В ревизии 1762 года — сын Ивана Гаврилова, записанный в ревизию 1744
+года шести недель, «умре в 745 году».}
 }
 
 {record::confession-1752:avdotya-ivanovna:
