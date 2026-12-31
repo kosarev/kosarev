@@ -6,7 +6,7 @@
 - [Алексей Алексеевич](aleksey-alekseevich.md)<sup>[1](#levinskoe-1816-21), [2](#revision-1834-16), [3](#ilya-line)</sup> (р. 1787–1788)
 
 **Сын:**
-- [Григорий Егорович](grigoriy-egorovich.md)<sup>[5](#vyazovka-1850), [6](#vyazovka-1858)</sup> (р. 1844–1846)
+- [Григорий Егорович Саголаев](grigoriy-egorovich.md)<sup>[5](#vyazovka-1850), [6](#vyazovka-1858)</sup> (р. 1844–1846)
 
 **Брат:**
 - [Ефим Алексеевич Согалаев](efim-alekseevich.md)<sup>[1](#levinskoe-1816-21), [2](#revision-1834-16), [3](#ilya-line), [4](#vyazovka-1835), [5](#vyazovka-1850), [6](#vyazovka-1858), [7](#vyazovka-alekseevy)</sup> (р. 1806–1808)
